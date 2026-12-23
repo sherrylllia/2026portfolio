@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project — Sherry Liang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Hanken+Grotesk:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="project-page">
+
+<header class="nav-wrap pp-nav">
+  <a class="back-btn" href="index.html#projects" id="backBtn">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+    <span data-i18n="ui.back">Back</span>
+  </a>
+  <a href="index.html" class="nav-logo pp-logo">SHERRY</a>
+  <div class="lang-switcher">
+    <button class="lang-btn" id="langToggle" aria-label="Language"><span id="currentLang">EN</span></button>
+    <div class="lang-dropdown" id="langDropdown">
+      <button class="lang-option active" data-lang="en">English</button>
+      <button class="lang-option" data-lang="zh">中文</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="pp-hero">
+    <div class="orbs small" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="pp-hero-inner">
+      <p class="eyebrow" id="ppCategory"></p>
+      <h1 class="pp-title" id="ppTitle"></h1>
+      <p class="pp-desc" id="ppDesc"></p>
+      <div class="pp-tags" id="ppTags"></div>
+      <div class="pp-meta" id="ppMeta"></div>
+    </div>
+  </section>
+
+  <article class="pp-body">
+    <div class="prose overlay-section-text" id="ppOverview"></div>
+    <div class="pp-images" id="ppImages"></div>
+    <a class="pill-btn dark" id="ppLink" href="#" target="_blank" rel="noopener"><span data-i18n="ui.link">View Full Project</span><i class="dot"></i></a>
+  </article>
+
+  <section class="pp-next" id="ppNext"></section>
+</main>
+
+<footer class="footer">
+  <span data-i18n="footer.left">© 2025 Sherry Liang. All rights reserved.</span>
+  <span data-i18n="footer.right">Designed with intention · Built with care</span>
+</footer>
+
+<script src="projects.js"></script>
+<script src="i18n.js"></script>
+<script src="project.js"></script>
+</body>
+</html>
