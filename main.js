@@ -11,9 +11,9 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 // ── PROJECT DATA ──
 const projects = {
   'graduation': {
-    category: { en: 'Graduation Project', zh: '畢業專題', ko: '졸업 프로젝트' },
-    title: { en: 'Pathways in Bloom', zh: '阡陌．盛放', ko: '졸업 프로젝트 제목' },
-    desc: { en: 'Re-imagining traditional Taiwanese ironwork through tech-art to revitalize urban collective memories.', zh: '以科技藝術重新詮釋台灣傳統鐵窗花，在光影與互動間重塑城市歷史記憶。', ko: '기술 예술로 대만 전통 창살 무늬를 재해석하여 도시의 역사적 기억을 재구성하다.' },
+    category: { en: 'Graduation Project', zh: '畢業專題' },
+    title: { en: 'Pathways in Bloom', zh: '阡陌．盛放' },
+    desc: { en: 'Re-imagining traditional Taiwanese ironwork through tech-art to revitalize urban collective memories.', zh: '以科技藝術重新詮釋台灣傳統鐵窗花，在光影與互動間重塑城市歷史記憶。' },
     overview: {
       en: `
         <h2>Role </h2> 
@@ -32,6 +32,12 @@ const projects = {
         
         <h2>Outcome</h2>
         <p>Through digital media, the project sought to re-translate Taiwan's iron-grille aesthetic for a new generation — bridging the memory gap between old and new eras, and letting a fading craft bloom again in people's hearts.</p>
+
+        <h2>Exhibition Video</h2>
+        <video controls preload="metadata" poster="ironwindow-poster.jpg" playsinline>
+          <source src="ironwindow.mp4" type="video/mp4">
+        </video>
+        <p><a href="https://1drv.ms/v/c/a417d2bb2f0f9558/IQDnVTAQMUD7T7FxAc1nFnyHAelT4DTi6_vI83DJxFFf8Ts?e=ZYF5Cz" target="_blank" rel="noopener">Watch on OneDrive</a></p>
 
         <h2>Wireframe</h2>
         <img src="1-1.png" alt="Wireframe">
@@ -62,6 +68,12 @@ const projects = {
         <h2>成果與期許</h2>
         <p>我們期待《阤陌・盛放》能透過數位媒介,將台灣傳統鐵窗花美學重新轉譯,承接起新舊時代的記憶斷層,並交融現代數位技術與傳統人文情懷,讓鐵窗花之美跨越時空的限制,再次於新時代與大眾的心底盛放。</p>
 
+        <h2>展覽影片</h2>
+        <video controls preload="metadata" poster="ironwindow-poster.jpg" playsinline>
+          <source src="ironwindow.mp4" type="video/mp4">
+        </video>
+        <p><a href="https://1drv.ms/v/c/a417d2bb2f0f9558/IQDnVTAQMUD7T7FxAc1nFnyHAelT4DTi6_vI83DJxFFf8Ts?e=ZYF5Cz" target="_blank" rel="noopener">在 OneDrive 觀看</a></p>
+
         <h2>Wireframe</h2>
         <img src="1-1.png" alt="Wireframe">
         <img src="1-2.png" alt="Wireframe">
@@ -73,49 +85,20 @@ const projects = {
         <img src="1-6.jpg" alt="Exhibition Photos">
       `,
       
-      ko: `
-      <h2>역할</h2>
-      <p>프로젝트 매니저 (PM)</p>
-
-      <h2>콘셉트</h2>
-      <p>철제 창살 무늬(鐵窗花)는 대만의 거리 풍경 중 가장 평범하면서도 가장 단단한 풍경입니다. 차가운 금속이지만 수십 년간 따뜻한 일상을 지켜왔습니다. 창문 하나, 그림자 하나에도 삶의 흔적이 담겨 있습니다. 저희 팀은 이 전통 공예를 빛과 영상, 인터랙션을 통해 새롭게 해석하여, 관람객을 골목("阤陌") 속으로 초대해 도시의 기억이 조용히 다시 피어나는 순간을 목격하게 했습니다.</p>
-
-      <h2>체험 포인트</h2>
-      <p>창살 무늬 그리기 체험 — 관람객이 직접 자신만의 창살 패턴을 그리며, 단순한 관람에서 직접 만드는 경험으로 전환</p>
-      <p>다이나믹 거리 풍경 벽 — 옛 골목의 분위기를 재현하는 프로젝션 기반의 반응형 벽</p>
-      <p>반입체 프로젝션 하우스 — 실제 건물 구조에 프로젝션 매핑을 더해 실물과 디지털 이미지를 결합</p>
-
-      <h2>진행 방식</h2>
-      <p>전시는 정적 전시 구역에서 시간의 흐름을 따라가는 것으로 시작하며, 텍스트 내레이션과 NFC 사운드 인터랙션을 결합해 관람객이 각 시대 속 창살 무늬의 흔적을 살펴보도록 합니다. 이어서 창살 무늬 그리기와 거리 풍경 함께 만들기 등의 체험을 통해, 관람객을 단순한 관찰자에서 이 전통의 아름다움을 다시 피어나게 하는 참여자로 전환시킵니다.</p>
-
-      <h2>성과</h2>
-      <p>디지털 미디어를 통해 대만 전통 철제 창살 무늬의 미학을 새로운 세대를 위해 재해석하고자 했습니다 — 신구 시대 사이의 기억 단절을 잇고, 현대 디지털 기술과 전통 인문 감성을 융합하여, 창살 무늬의 아름다움이 시공간의 제약을 넘어 새로운 시대와 대중의 마음속에서 다시 피어나기를 바랍니다.</p>
-
-      <h2>와이어프레임</h2>
-      <img src="1-1.png" alt="Wireframe">
-      <img src="1-2.png" alt="Wireframe">
-      <img src="1-3.png" alt="Wireframe">
-
-      <h2>현장 사진</h2>
-      <img src="1-4.jpg" alt="Exhibition Photos">
-      <img src="1-5.jpg" alt="Exhibition Photos">
-      <img src="1-6.jpg" alt="Exhibition Photos">
-    `,
     
     },
-    role: { en: 'Project Manager (Finance & Logistics), UX Researcher, Storytelling Designer ', zh: '專案管理、總務、UX 研究員、故事牆設計', ko: '프로젝트 매니저 (총무), UX 리서처, 스토리텔링 디자이너' },
+    role: { en: 'Project Manager (Finance & Logistics), UX Researcher, Storytelling Designer ', zh: '專案管理、總務、UX 研究員、故事牆設計' },
     tags: ['PM','GA','UX Research', 'UI Design', 'Figma'],
     link: 'https://nccudct17th.com/',
     images: [],
   },
   'uiux-01': {
-    category: { en: 'Internship', zh: '實習經歷', ko: '인턴십' },
-    title: { en: 'Hua Nan Bank — Banking Tutorial Website', zh: '華南銀行 行動銀行・網路銀行操作教學網站', ko: '화난은행 - 뱅킹 튜토리얼 웹사이트' },
-    time: { en: 'July 2025 - August 2025', zh: '2025 年 7 月 - 2025 年 8 月', ko: '2025년 7월 - 2025년 8월' },
+    category: { en: 'Internship', zh: '實習經歷' },
+    title: { en: 'Hua Nan Bank — Banking Tutorial Website', zh: '華南銀行 行動銀行・網路銀行操作教學網站' },
+    time: { en: 'July 2025 - August 2025', zh: '2025 年 7 月 - 2025 年 8 月' },
     desc: {
       en: 'A step-by-step tutorial website guiding customers through three core functions of Hua Nan Bank\'s mobile and online banking.',
       zh: '一個操作教學網站，帶領使用者逐步完成華南銀行行動銀行與網路銀行的三項核心功能。',
-      ko: '화난은행 모바일 및 온라인 뱅킹의 핵심 기능 3가지를 안내하는 단계별 튜토리얼 웹사이트입니다.'
     },
     overview: {
       en: `
@@ -163,44 +146,38 @@ const projects = {
         <img src="2-1.png" alt="Wireframe">
         <img src="2-2.png" alt="Wireframe">
       `,
-      ko: `
-        <h2>역할</h2>
-        <p>금융 기술 부서, UI 프로젝트 인턴</p>
-
-        <h2>배경</h2>
-        <p>화난은행 금융 기술 부서에서 인턴십을 하는 동안, 고객들이 모바일 및 온라인 뱅킹의 기본적인 이용 방법(계좌 개설, 대출 신청, 디지털 계좌 서비스 등)에 대해 자주 고객센터에 문의한다는 점을 발견했습니다. 이를 스스로 해결할 수 있는 안내 자료가 없었습니다.</p>
-
-        <h2>담당 업무</h2>
-        <p>모바일 앱과 온라인 뱅킹의 기존 흐름을 정리하고, 사용자가 자주 막히는 단계를 파악했습니다.</p>
-        <p>Figma에서 단계별 UI와 페이지 구조를 설계하여, 각 흐름을 명확하고 번호가 매겨진 안내로 나누었습니다.</p>
-        <p>Weba를 사용해 인터랙티브 튜토리얼 웹사이트를 제작하고 배포했습니다.</p>
-
-        <h2>성과</h2>
-        <p>세 가지 핵심 뱅킹 기능을 모두 다루는 셀프 서비스 튜토리얼 사이트를 완성하여, 신규 및 기존 고객 모두가 고객센터 문의 없이 주요 은행 업무를 처리할 수 있도록 했습니다.</p>
-      `,
     },
-    role: { en: 'UI/UX Designer, Content Designer', zh: 'UI/UX 設計師、內容設計', ko: 'UI/UX 디자이너, 콘텐츠 디자이너' },
+    role: { en: 'UI/UX Designer, Content Designer', zh: 'UI/UX 設計師、內容設計' },
     tags: ['FinTech', 'Internship', 'Figma', 'Weba'],
     link: 'https://www.huana.com.tw/tw/index.html',
     images: [],
   },
   'uiux-02': {
-    category: { en: 'UI/UX Concept', zh: 'UI/UX 概念', ko: 'UI/UX 컨셉' },
-    title: { en: 'Undiscovered Taipei — App Redesign', zh: '「現在玩台北」App Redesign', ko: '언디스커버드 타이베이 - 앱 리디자인' },
+    category: { en: 'UI/UX Concept', zh: 'UI/UX 概念' },
+    title: { en: 'Undiscovered Taipei — App Redesign', zh: '「現在玩台北」App Redesign' },
     desc: {
       en: 'A comprehensive travel guide app redesign that helps tourists discover, filter, and plan itineraries around Taipei on the go.',
       zh: '一款台北旅遊指南 App 的重新設計，幫助旅客隨時隨地探索景點、篩選條件並規劃行程。',
-      ko: '타이베이를 여행하는 관광객이 명소를 탐색하고, 조건을 필터링하고, 여정을 계획할 수 있도록 돕는 종합 여행 가이드 앱 리디자인입니다.',
     },
     overview: {
       en: `
+        <h2>Introduction Video</h2>
+        <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/8vPXO-G2SJU" title="Undiscovered Taipei" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <p><a href="https://youtu.be/8vPXO-G2SJU" target="_blank" rel="noopener">Watch on YouTube</a></p>
+
         <h2>Background</h2>
         <p>Undiscovered Taipei (現在玩台北) is a comprehensive travel guide app designed for tourists exploring Taipei. Our team conducted a redesign to address usability issues surfaced through testing, and to strengthen the app's visual identity and brand character.</p>
+
+        <h2>Service Concept</h2>
+        <div class="dp-cards"><div class="dp-card"><div class="dp-title">One-stop convenience</div><ul><li>Rich, trustworthy Taipei travel information in one place, so travelers spend less time searching while planning.</li></ul></div><div class="dp-card"><div class="dp-title">Localized travel information</div><ul><li>Cultural background for attractions and events, so travelers who want to explore deeply can connect with local life more easily.</li></ul></div><div class="dp-card"><div class="dp-title">Personalized, location-aware service</div><ul><li>Uses real-time location to recommend nearby attractions, food and lodging, which can be added to a personal itinerary.</li></ul></div></div>
 
         <h2>Target Audience</h2>
         <p>Deep-exploration tourists — seek unique cultural and culinary experiences</p>
         <p>Efficiency-focused users — want fast, easy access to travel info</p>
         <p>Itinerary planners — value comprehensive and detailed travel information</p>
+
+        <h2>User Needs & Expectations</h2>
+        <div class="dsn-needs"><div class="dsn-col"><div class="dp-title">Emotion</div><div class="dsn-need"><span class="dsn-n">Relax while traveling</span><span class="dsn-arrow">→</span><span class="dsn-s">Cheat-sheet style, visual charts to reduce reading load</span></div><div class="dsn-need"><span class="dsn-n">Experience local culture more deeply</span><span class="dsn-arrow">→</span><span class="dsn-s">Distinctive visual elements</span></div><div class="dsn-need"><span class="dsn-n">Avoid unfriendly encounters with locals</span><span class="dsn-arrow">→</span><span class="dsn-s">Online customer service</span></div><div class="dsn-need"><span class="dsn-n">Stay focused on the trip itself</span><span class="dsn-arrow">→</span><span class="dsn-s">Audio guide</span></div></div><div class="dsn-col"><div class="dp-title">Behavior</div><div class="dsn-need"><span class="dsn-n">Find information quickly and accurately</span><span class="dsn-arrow">→</span><span class="dsn-s">Tab categories</span></div><div class="dsn-need"><span class="dsn-n">A smooth experience</span><span class="dsn-arrow">→</span><span class="dsn-s">Simple, clear pages; feature names that match what they do</span></div><div class="dsn-need"><span class="dsn-n">Get integrated information in one app</span><span class="dsn-arrow">→</span><span class="dsn-s">Many kinds of Taipei travel info, one-stop service</span></div></div><div class="dsn-col"><div class="dp-title">Reflection</div><div class="dsn-need"><span class="dsn-n">Keep memories of the trip</span><span class="dsn-arrow">→</span><span class="dsn-s">Travel article posting feature</span></div></div></div>
 
         <h2>Testing Results & Solutions</h2>
         <p><strong>Barrier 1:</strong> Users couldn't link the "Tourism" tab to the attractions page. <strong>Solution:</strong> Surfaced tourism features on the homepage and renamed the tab to "Sightseeing," then validated with A/B testing.</p>
@@ -208,11 +185,35 @@ const projects = {
         <p><strong>Barrier 3:</strong> Users wanted a map of nearby attractions to plan itineraries more easily. <strong>Solution:</strong> Added a "Nearby Attractions Map" on the Select Locations page and an "Itinerary Map" on the Plan Itinerary page.</p>
         <p><strong>Barrier 4:</strong> Users feared losing their selected attractions when choosing food. <strong>Solution:</strong> Displayed the number of selected locations on the "Add to Itinerary" button to build user confidence.</p>
 
+        <h2>Brand Traits</h2>
+        <div class="dsn-chips"><span class="dsn-chip">Smart</span><span class="dsn-chip">Diverse</span><span class="dsn-chip">Reliable</span><span class="dsn-chip">Friendly</span><span class="dsn-chip">Local</span><span class="dsn-chip">Considerate</span></div>
+
+        <h2>Brand Character: Li Zhang Bo (里長伯)</h2>
+        <p>In Taiwan, a <em>lizhang</em> (里長) is the elected head of a <em>li</em>, the smallest neighborhood unit, and people affectionately call them <em>Li Zhang Bo</em>, "Uncle Li Zhang." Almost everyone knows who theirs is. He knows the neighborhood inside out, turns up whenever something local needs sorting out, and is famously a little nosy — always keen to get involved in other people's business.</p>
+        <p>That is the personality we wanted for the app. A travel guide who is "nosy" in a caring way asks where you are headed, offers local tips before you ask, and makes visitors feel looked after. Li Zhang Bo became the final brand character because this trait fits the brand's reliable and caring personality, and gives the app a warm, local voice.</p>
+        <div class="dsn-chips"><span class="dsn-chip">Considerate &amp; understanding</span><span class="dsn-chip">Reliable &amp; up-to-date</span><span class="dsn-chip">Friendly &amp; emotionally connected</span></div>
+
+        <h2>Brand Voice</h2>
+        <p>To match the reliable and caring personality, the tone of voice is kind and approachable across greetings, success and error feedback.</p>
+        <div class="dsn-voices"><div class="dsn-voice"><div class="dsn-voice-label">Login greeting</div><div class="dsn-voice-box"><div class="dsn-voice-title">Good morning!</div><div>Want to take a walk around here?</div><div class="dsn-voice-btn"></div></div></div><div class="dsn-voice"><div class="dsn-voice-label">Success feedback</div><div class="dsn-voice-box"><div class="dsn-voice-title">Notice</div><div>Your review has been posted!</div><div class="dsn-voice-btn">OK</div></div></div><div class="dsn-voice"><div class="dsn-voice-label">Error feedback</div><div class="dsn-voice-box"><div class="dsn-voice-title">Notice</div><div>Oops! Please try again!</div><div class="dsn-voice-btn">OK</div></div></div></div>
+
         <h2>Visual Design</h2>
         <p>Defined a primary and secondary color scheme, selected Taipei Sans TC as the typeface, and adopted an illustrated visual style throughout the app.</p>
 
-        <h2>Brand Character</h2>
-        <p>Created "Li Zhang Bo" (里長伯), a guide character embodying three traits: considerate & understanding, reliable & up-to-date, and friendly & emotionally connected — giving the app a warm, local voice.</p>
+        <h3 class="dsn-h3">Visual Language</h3>
+        <p><strong>Visual style</strong></p><div class="dsn-chips"><span class="dsn-chip">Minimal</span><span class="dsn-chip">Rounded</span><span class="dsn-chip">Illustrated</span></div>
+        <p><strong>Primary colors</strong></p><div class="dsn-swatches"><div class="dsn-sw"><span class="dsn-dot" style="background:#02AFB6"></span><span>Teal<br><code>#02AFB6</code></span></div><div class="dsn-sw"><span class="dsn-dot" style="background:#FFFFFF"></span><span>White<br><code>#FFFFFF</code></span></div></div><p><strong>Secondary colors</strong></p><div class="dsn-swatches"><div class="dsn-sw"><span class="dsn-dot" style="background:#F04F25"></span><span>Orange<br><code>#F04F25</code></span></div><div class="dsn-sw"><span class="dsn-dot" style="background:#1E1D19"></span><span>Black<br><code>#1E1D19</code></span></div><div class="dsn-sw"><span class="dsn-dot" style="background:#757575"></span><span>Gray<br><code>#757575</code></span></div><div class="dsn-sw"><span class="dsn-dot" style="background:#DBDDD0"></span><span>Light gray<br><code>#DBDDD0</code></span></div></div>
+        <p><strong>Typography</strong></p>
+        <div class="dsn-type"><div class="dsn-t1">Taipei Sans TC Bold — Title, 20pt, <code>#1E1D19</code></div><div class="dsn-t2">Taipei Sans TC Regular — Body, 14pt, <code>#757575</code></div><div class="dsn-t3">Taipei Sans TC Regular / Bold — Icon labels and buttons, 12pt, color adjusted to the icon and interface position</div></div>
+        <p><strong>Photo guidelines</strong> — all images use a corner radius of 25.</p>
+        <div class="dsn-ratios"><div class="dsn-r" style="width:80px;height:100px">4:5</div><div class="dsn-r" style="width:120px;height:80px">3:2</div><div class="dsn-r" style="width:90px;height:90px">1:1</div><div class="dsn-r" style="width:90px;height:90px;border-radius:50%">1:1</div></div>
+        <p>Portrait 4:5 · Landscape 3:2 · Square 1:1 · Circle 1:1</p>
+        <p><strong>Graphic sources</strong> — icons: Lucide Icons; illustration assets: Vectorshelf.</p>
+        <p>The brand and visual language were developed as a five-member team project.</p>
+
+        <h3 class="dsn-h3">Main Visual &amp; Interface</h3>
+        <img src="taipei-visual-1.jpg" alt="Main visual">
+        <img src="taipei-visual-2.jpg" alt="Interface">
 
         <h2>Outcome</h2>
         <p>Delivered a redesigned information architecture, an improved prototype addressing four key usability barriers, and a cohesive visual identity across the Find & Filter Attractions, Collect Attractions, and Plan a Trip flows.</p>
@@ -220,13 +221,23 @@ const projects = {
         <img src="6-1.png" alt="Poster">
         `,
       zh: `
+        <h2>介紹影片</h2>
+        <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/8vPXO-G2SJU" title="Undiscovered Taipei" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <p><a href="https://youtu.be/8vPXO-G2SJU" target="_blank" rel="noopener">在 YouTube 觀看</a></p>
+
         <h2>專案背景</h2>
         <p>「現在玩台北」是一款為來台旅客打造的綜合性旅遊指南 App。我們團隊針對測試中發現的可用性問題進行重新設計，並強化 App 的視覺識別與品牌角色。</p>
+
+        <h2>服務概念</h2>
+        <div class="dp-cards"><div class="dp-card"><div class="dp-title">便利的一站式服務</div><ul><li>提供豐富且值得信賴的台北旅遊資訊，讓旅客規劃行程時減少查找的繁瑣，提升效率與便捷性。</li></ul></div><div class="dp-card"><div class="dp-title">在地化的旅遊資訊</div><ul><li>提供景點與活動的文化背景知識，讓渴望深度探索台北的旅客更容易與當地產生交流與連結。</li></ul></div><div class="dp-card"><div class="dp-title">個人化適地性服務</div><ul><li>透過即時定位推薦周邊景點、美食、住宿，並可加入行程，規劃屬於自己的旅遊行程。</li></ul></div></div>
 
         <h2>目標受眾</h2>
         <p>深度探索型旅客：追求獨特的文化與美食體驗</p>
         <p>效率導向使用者：希望快速、輕鬆取得旅遊資訊</p>
         <p>行程規劃者：重視完整且詳細的旅遊資訊</p>
+
+        <h2>使用者需求與期待</h2>
+        <div class="dsn-needs"><div class="dsn-col"><div class="dp-title">情感</div><div class="dsn-need"><span class="dsn-n">旅遊時能放鬆身心</span><span class="dsn-arrow">→</span><span class="dsn-s">懶人包、視覺化圖表，減低閱讀文字的負擔</span></div><div class="dsn-need"><span class="dsn-n">更深入體驗在地文化</span><span class="dsn-arrow">→</span><span class="dsn-s">具有特色的視覺元素</span></div><div class="dsn-need"><span class="dsn-n">不想遇到不友善的當地人</span><span class="dsn-arrow">→</span><span class="dsn-s">線上客服</span></div><div class="dsn-need"><span class="dsn-n">專注於旅遊當下的體驗</span><span class="dsn-arrow">→</span><span class="dsn-s">語音導覽</span></div></div><div class="dsn-col"><div class="dp-title">行為</div><div class="dsn-need"><span class="dsn-n">快速精準的查找資訊</span><span class="dsn-arrow">→</span><span class="dsn-s">Tabs 分類</span></div><div class="dsn-need"><span class="dsn-n">流暢的使用體驗</span><span class="dsn-arrow">→</span><span class="dsn-s">頁面簡單清晰，功能名稱和實際操作內容相符</span></div><div class="dsn-need"><span class="dsn-n">在 APP 中獲取整合性的資訊</span><span class="dsn-arrow">→</span><span class="dsn-s">包含台北多種旅遊資訊，一站式服務</span></div></div><div class="dsn-col"><div class="dp-title">反思</div><div class="dsn-need"><span class="dsn-n">可以記錄旅遊回憶</span><span class="dsn-arrow">→</span><span class="dsn-s">發布旅遊文章功能</span></div></div></div>
 
         <h2>測試結果與解法</h2>
         <p><strong>障礙一：</strong>使用者無法將「旅遊」分頁與景點頁面聯想在一起。<strong>解法：</strong>在首頁呈現旅遊功能，並將分頁改名為「觀光」，再透過 A/B 測試驗證。</p>
@@ -234,56 +245,53 @@ const projects = {
         <p><strong>障礙三：</strong>使用者希望能看到鄰近景點地圖，方便規劃行程。<strong>解法：</strong>在「選擇地點」頁面加上「鄰近景點地圖」、在「規劃行程」頁面加上「行程地圖」。</p>
         <p><strong>障礙四：</strong>使用者擔心在選擇美食時會遺失已選的景點。<strong>解法：</strong>在「加入行程」按鈕上顯示已選地點數量，增加使用者信心。</p>
 
+        <h2>品牌特質</h2>
+        <div class="dsn-chips"><span class="dsn-chip">聰明的</span><span class="dsn-chip">多元的</span><span class="dsn-chip">可靠的</span><span class="dsn-chip">親切的</span><span class="dsn-chip">在地的</span><span class="dsn-chip">貼心的</span></div>
+
+        <h2>品牌角色：里長伯</h2>
+        <p>對台灣人來說，里長是民選的「里」（最小的地方行政單位）的負責人，大家習慣親切地稱他「里長伯」。幾乎每個人都知道自己社區的里長伯是誰：他對街坊瞭若指掌，地方上有什麼事都會出面處理，而且最有名的特徵是有點愛管閒事，總是熱心關心別人的事。</p>
+        <p>這正是我們想賦予 App 的個性。一位「愛管閒事」的旅遊嚮導，會主動問你要去哪裡、不等你開口就先分享在地小提醒，讓旅客感覺被照顧。里長伯最後成為定案的品牌角色，是因為這項特質貼合品牌可靠又貼心的個性，也讓 App 擁有溫暖而在地的語氣。</p>
+        <div class="dsn-chips"><span class="dsn-chip">貼心、善解人意</span><span class="dsn-chip">可靠、即時</span><span class="dsn-chip">親切的情感連結</span></div>
+
+        <h2>品牌聲音</h2>
+        <p>配合可靠貼心的品牌個性，在登入問候、成功與錯誤回饋中，都以親切的語氣說話。</p>
+        <div class="dsn-voices"><div class="dsn-voice"><div class="dsn-voice-label">登入問候語</div><div class="dsn-voice-box"><div class="dsn-voice-title">早安！</div><div>想去這邊走走嗎？</div><div class="dsn-voice-btn"></div></div></div><div class="dsn-voice"><div class="dsn-voice-label">成功回饋</div><div class="dsn-voice-box"><div class="dsn-voice-title">提示</div><div>評論發佈成功囉！</div><div class="dsn-voice-btn">確定</div></div></div><div class="dsn-voice"><div class="dsn-voice-label">錯誤回饋</div><div class="dsn-voice-box"><div class="dsn-voice-title">提示</div><div>噢喔！請再試一次！</div><div class="dsn-voice-btn">確定</div></div></div></div>
+
         <h2>視覺設計</h2>
         <p>制定主色與輔色配色方案，選用台北黑體（Taipei Sans TC）作為字體，並採用插畫風格貫穿整體視覺。</p>
 
-        <h2>品牌角色</h2>
-        <p>設計「里長伯」作為 App 的引導角色，具備三項特質：體貼與理解、可靠與即時、親切與情感連結，賦予 App 溫暖且在地的語氣。</p>
+        <h3 class="dsn-h3">視覺語彙</h3>
+        <p><strong>視覺風格</strong></p><div class="dsn-chips"><span class="dsn-chip">簡約</span><span class="dsn-chip">圓潤</span><span class="dsn-chip">插畫風</span></div>
+        <p><strong>主色</strong></p><div class="dsn-swatches"><div class="dsn-sw"><span class="dsn-dot" style="background:#02AFB6"></span><span>主色 青綠<br><code>#02AFB6</code></span></div><div class="dsn-sw"><span class="dsn-dot" style="background:#FFFFFF"></span><span>白<br><code>#FFFFFF</code></span></div></div><p><strong>輔色</strong></p><div class="dsn-swatches"><div class="dsn-sw"><span class="dsn-dot" style="background:#F04F25"></span><span>橘紅<br><code>#F04F25</code></span></div><div class="dsn-sw"><span class="dsn-dot" style="background:#1E1D19"></span><span>黑<br><code>#1E1D19</code></span></div><div class="dsn-sw"><span class="dsn-dot" style="background:#757575"></span><span>灰<br><code>#757575</code></span></div><div class="dsn-sw"><span class="dsn-dot" style="background:#DBDDD0"></span><span>淺灰<br><code>#DBDDD0</code></span></div></div>
+        <p><strong>字體與字級規範</strong></p>
+        <div class="dsn-type"><div class="dsn-t1">台北黑體 Taipei Sans TC Bold — 標題 20pt，<code>#1E1D19</code></div><div class="dsn-t2">台北黑體 Taipei Sans TC Regular — 內文 14pt，<code>#757575</code></div><div class="dsn-t3">台北黑體 Taipei Sans TC Regular / Bold — icon 文字與按鈕 12pt，依 icon、介面位置調整配色</div></div>
+        <p><strong>照片使用規範</strong>：所有圖片使用圓角 25。</p>
+        <div class="dsn-ratios"><div class="dsn-r" style="width:80px;height:100px">4:5</div><div class="dsn-r" style="width:120px;height:80px">3:2</div><div class="dsn-r" style="width:90px;height:90px">1:1</div><div class="dsn-r" style="width:90px;height:90px;border-radius:50%">1:1</div></div>
+        <p>直式 4:5 · 橫式 3:2 · 方形 1:1 · 圓形 1:1</p>
+        <p><strong>圖形素材來源</strong>：icon 來自 Lucide Icons；插畫素材來自 Vectorshelf。</p>
+        <p>品牌與視覺語彙為五人小組共同完成。</p>
+
+        <h3 class="dsn-h3">主視覺與介面</h3>
+        <img src="taipei-visual-1.jpg" alt="Main visual">
+        <img src="taipei-visual-2.jpg" alt="Interface">
 
         <h2>成果</h2>
         <p>完成重新規劃的資訊架構、針對四大可用性障礙優化的原型，以及貫穿「找景點與篩選」、「收藏景點」、「規劃行程」三大流程的一致視覺識別。</p>
 
         <img src="6-1.png" alt="Poster">
       `,
-      ko: `
-        <h2>배경</h2>
-        <p>언디스커버드 타이베이(現在玩台北)는 타이베이를 여행하는 관광객을 위한 종합 여행 가이드 앱입니다. 저희 팀은 테스트를 통해 발견된 사용성 문제를 해결하고, 앱의 비주얼 아이덴티티와 브랜드 캐릭터를 강화하기 위해 리디자인을 진행했습니다.</p>
-
-        <h2>타겟 사용자</h2>
-        <p>심층 탐방형 여행객 — 독특한 문화 및 미식 경험을 추구</p>
-        <p>효율 중심 사용자 — 빠르고 쉬운 여행 정보 접근을 원함</p>
-        <p>일정 계획자 — 포괄적이고 상세한 여행 정보를 중시</p>
-
-        <h2>테스트 결과 및 해결책</h2>
-        <p><strong>장벽 1:</strong> 사용자가 "관광" 탭과 명소 페이지를 연결하지 못함. <strong>해결책:</strong> 홈페이지에 관광 기능을 노출하고 탭 이름을 "구경하기"로 변경한 후 A/B 테스트로 검증.</p>
-        <p><strong>장벽 2:</strong> 사용자가 결과를 보기 전에 모든 필터를 채워야 한다고 오해. <strong>해결책:</strong> "옵션 펼치기"를 "더 보기"로 변경하고 펼침/접힘 아이콘을 추가해 인지 부담을 줄임.</p>
-        <p><strong>장벽 3:</strong> 사용자가 일정을 쉽게 계획할 수 있도록 주변 명소 지도를 원함. <strong>해결책:</strong> "장소 선택" 페이지에 "주변 명소 지도"를, "일정 계획" 페이지에 "일정 지도"를 추가.</p>
-        <p><strong>장벽 4:</strong> 사용자가 음식을 고를 때 선택한 명소를 잃을까 봐 걱정. <strong>해결책:</strong> "일정에 추가" 버튼에 선택한 장소 수를 표시해 사용자 신뢰도를 높임.</p>
-
-        <h2>비주얼 디자인</h2>
-        <p>주 색상 및 보조 색상 팔레트를 정하고, 서체는 타이베이 산스 TC(Taipei Sans TC)를 선택했으며, 전체적으로 일러스트 스타일을 적용했습니다.</p>
-
-        <h2>브랜드 캐릭터</h2>
-        <p>앱의 안내 캐릭터인 "리장보"(里長伯)를 만들었으며, 배려심 있고 이해심 많음, 신뢰할 수 있고 최신 정보를 제공함, 친근하고 정서적으로 연결됨이라는 세 가지 특성을 담아 앱에 따뜻하고 지역색 있는 톤을 부여했습니다.</p>
-
-        <h2>성과</h2>
-        <p>재구성된 정보 구조, 네 가지 핵심 사용성 문제를 해결한 개선된 프로토타입, 그리고 명소 찾기 및 필터링, 명소 저장, 일정 계획이라는 세 가지 흐름 전반에 걸친 일관된 비주얼 아이덴티티를 완성했습니다.</p>
-
-        <img src="6-1.png" alt="Poster">
-      `,
     },
-    role: { en: 'UX Researcher, Wireframing, Information Architecture', zh: 'UX 研究員、線框圖繪製、資訊架構規劃', ko: 'UX 리서처, 와이어프레임, 정보 구조 설계' },
+    role: { en: 'UX Researcher, Wireframing, Information Architecture', zh: 'UX 研究員、線框圖繪製、資訊架構規劃' },
     tags: ['Travel', 'Usability Testing', 'Design System'],
     link: 'https://www.figma.com/proto/52CwQJUOuSwyIgXK0CRUlD/113-1%E4%BA%BA%E6%A9%9F%E4%BB%8B%E9%9D%A2%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%B5%84?page-id=158:3625&node-id=490-10426&p=f&viewport=-19600,-6798,0.71&t=B0fQyMiuZCdV1Kgf-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=490:10426&show-proto-sidebar=1',
     images: [],
   },
   'uiux-03': {
-    category: { en: 'UI/UX Concept', zh: 'UI/UX 概念', ko: 'UI/UX 컨셉' },
-    title: { en: 'HomeMate — a rental & roommate-matching app design', zh: '「居然有你」租屋與找室友 App 服務設計', ko: 'HomeMate - 임대 및 룸메이트 매칭 앱 디자인' },
+    category: { en: 'UI/UX Concept', zh: 'UI/UX 概念' },
+    title: { en: 'HomeMate — a rental & roommate-matching app design', zh: '「居然有你」租屋與找室友 App 服務設計' },
     desc: {
       en: 'A rental & roommate-matching app helping young renters find both their ideal home and the right roommate in one place.',
       zh: '一款租屋與找室友的服務型 App，幫助年輕租屋族一站解決找房與找室友的需求。',
-      ko: '이상적인 집과 맞는 룸메이트를 한 곳에서 찾을 수 있도록 돕는 임대 및 룸메이트 매칭 앱입니다.',
     },
     overview: {
       en: `
@@ -322,350 +330,313 @@ const projects = {
         <h2>使用工具</h2>
         <p>Figma</p>
       `,
-      ko: `
-        <h2>배경</h2>
-        <p>젊은 세입자들에게 함께 사는 것은 임대료와 삶의 질 사이의 균형을 의미하는 경우가 많습니다. 저희는 집을 찾는 것과 맞는 룸메이트를 찾는 것을 하나의 경험으로 연결하여 이 앱을 디자인했습니다.</p>
-
-        <h2>디자인 포인트</h2>
-        <p><strong>집 찾기</strong></p>
-        <p>지도 기반 매물 검색</p>
-        <p>조건별 필터링</p>
-        <p>리뷰 및 소통 시스템</p>
-        <p><strong>룸메이트 찾기</strong></p>
-        <p>룸메이트 매칭 디자인</p>
-        <p>성격 테스트 기반 매칭 결과</p>
-        <p>선호도별 맞춤 필터링</p>
-        <p>리뷰 및 소통 시스템</p>
-
-        <h2>도구</h2>
-        <p>Figma</p>
-      `,
     },
-    role: { en: 'UI/UX Designer', zh: 'UI/UX 設計師', ko: 'UI/UX 디자이너' },
+    role: { en: 'UI/UX Designer', zh: 'UI/UX 設計師' },
     tags: ['Rental', 'Roommate Matching', 'Design System'],
     link: 'https://reurl.cc/46EmV3',
     images: ['3-1.png'],
   },
-  'graphic-01': {
-    category: { en: 'Graphic Design', zh: '平面設計', ko: '그래픽 디자인' },
-    title: { en: 'E-commerce Visual Design', zh: '電商平台視覺設計', ko: 'E-커머스 비주얼 디자인' },
-    desc: { en: 'Visual identity and UI design for an e-commerce platform.', zh: '電商平台的視覺識別與介面設計。', ko: 'E-커머스 플랫폼의 비주얼 아이덴티티와 UI 디자인.' },
-    overview: { en: 'Describe the project background, goals, and results here.', zh: '在這裡描述專案背景、目標與成果。', ko: '프로젝트 배경, 목표, 결과를 여기에 작성하세요.' },
-    role: { en: 'Graphic Designer', zh: '平面設計師', ko: '그래픽 디자이너' },
-    tags: ['Branding', 'Visual'],
-    link: '#',
-    images: [],
-  },
-  'adv-01': {
-    category: { en: 'Advertising & PR', zh: '公關廣告', ko: '광고 및 PR' },
-    title: { en: 'Beverage Brand Revival — Marketing Proposal', zh: '經典氣泡飲料品牌再造 — 行銷企劃提案', ko: '전통 탄산음료 브랜드 리뉴얼 - 마케팅 제안' },
+  'uiux-04': {
+    category: { en: 'UI/UX Concept', zh: 'UI/UX 概念' },
+    title: { en: 'Cartie — a Shopping Assistant Robot for the Supermarket', zh: 'Cartie — 超市購物助理機器人' },
     desc: {
-      en: 'A marketing campaign proposal to rejuvenate a legacy Taiwanese soda brand and re-engage younger consumers.',
-      zh: '一份行銷企劃提案，為經典台灣氣泡飲料品牌注入活力，重新吸引年輕消費者。',
-      ko: '전통 대만 탄산음료 브랜드에 활력을 불어넣고 젊은 소비자를 다시 사로잡기 위한 마케팅 캠페인 제안입니다.',
+      en: 'A cart-mounted, friendly shopping assistant robot that helps shoppers find items, build a list, track the total and check out on the cart.',
+      zh: '裝在購物車上的 Q 版購物助理機器人，協助找商品、整理清單、即時計算金額，並可直接在購物車上結帳。',
     },
     overview: {
       en: `
+        <h2>Role</h2>
+        <p>Function ideation, interface design and physical mockup making (team of 3)</p>
+
         <h2>Background</h2>
-        <p>The client is a well-known Taiwanese carbonated soft drink brand that first introduced American-style root beer to Taiwan and localized it into an iconic national drink. Rising in the 1950s alongside Taiwan's economic growth, the brand became deeply embedded in local culture — even inspiring urban legends about its supposed health benefits. In recent years, however, sales have plateaued as consumer preferences shift and Gen Z gravitates toward newer trends.</p>
+        <p>In large supermarkets, shoppers often feel overwhelmed and spend a lot of time looking for what they need. The idea started from everyday shopping experience, not from user interviews or observation.</p>
 
-        <h2>Challenge</h2>
-        <p>How might we rejuvenate a legacy brand's image and re-capture the attention of younger consumers, without losing the nostalgic identity that built its reputation?</p>
+        <h2>Functions</h2>
+        <p>Smart item navigation — guides users to products inside the store</p>
+        <p>Voice command interaction — search for products or build a list hands-free</p>
+        <p>Shopping list &amp; cost tracking — organizes items and calculates the running total</p>
+        <p>On-cart checkout — pay directly on the cart and skip the checkout line</p>
 
-        <h2>Approach</h2>
-        <p>Proposed a NT$10 million marketing campaign running July–September 2025 (a two-month window), targeting consumers aged 20–29. The proposal outlined a set of integrated marketing activities designed to reposition the brand as relevant and appealing to a younger audience while preserving its nostalgic brand equity.</p>
+        <h2>Design Process</h2>
+        <p>My first idea was for the whole cart to be the robot, able to fetch items or lead shoppers to them. The team felt this was too costly and technically unrealistic, so we scaled it down to a cart-mounted assistant. Reaching items on high shelves remained unsolved. After discussion we added on-cart checkout, which also removed the hassle of the checkout line.</p>
+        <p>Flow: sketch → professor feedback (UI improvements, voice support, self-checkout) → interface UI → voice interaction prototype with a custom Gemini Gem → scenario photos → physical mockup → poster.</p>
 
-        <h2>My Role</h2>
-        <p>STP Analysis</p>
-        <p>Visual Design</p>
-        <p>Campaign Ideation</p>
+        <h2>Sketch</h2>
+        <img src="cartie-1.jpg" alt="Sketch">
 
-        <img src="4-1.png" alt="Advertising & PR">
+        <h2>Interface</h2>
+        <img src="cartie-2.jpg" alt="Interface">
+        <img src="cartie-3.jpg" alt="Interface">
+
+        <h2>Scenarios</h2>
+        <img src="cartie-4.jpg" alt="Scenario photos">
+
+        <h2>Scenario Video</h2>
+        <video controls preload="metadata" poster="cartie-scenario-poster.jpg" playsinline>
+          <source src="cartie-scenario-web.mp4" type="video/mp4">
+        </video>
+        <p>An AI-generated video simulating a shopping scenario with Cartie, made by a teammate.</p>
+
+
+        <h2>Prototype &amp; Poster</h2>
+        <img src="cartie-5.jpg" alt="Prototype">
+        <img src="cartie-7.jpg" alt="Physical mockup">
+        <img src="cartie-6.jpg" alt="Poster">
       `,
       zh: `
+        <h2>Role</h2>
+        <p>功能發想、介面設計、實體模型製作（三人小組）</p>
+
         <h2>專案背景</h2>
-        <p>本案客戶為台灣知名的碳酸飲料品牌,最初將美國流行的 Root Beer 引進台灣並進行在地化改良,興起於 1950 年代,伴隨台灣經濟發展成長,成為家喻戶曉的經典品牌,甚至衍生出許多獨特的都市傳說(如加鹽治感冒、中暑等)。然而近年來,隨著消費者口味轉變、Z 世代追求新潮流,品牌在碳酸飲料市場的銷售表現逐漸停滯。</p>
+        <p>在大型超市裡，顧客常因商品太多而不知所措，也花很多時間找東西。這個題目來自日常購物經驗，未做使用者訪談或觀察。</p>
 
-        <h2>面臨的課題</h2>
-        <p>如何在保留品牌懷舊價值的同時,重新讓年輕世代對這個經典品牌產生興趣與好感?</p>
+        <h2>功能</h2>
+        <p>智慧尋找商品：引導使用者在店內找到商品</p>
+        <p>語音指令互動：用說的搜尋商品、建立清單</p>
+        <p>購物清單與即時金額：自動整理品項並計算總價</p>
+        <p>購物車上直接結帳：不用排隊結帳</p>
 
-        <h2>企劃方向</h2>
-        <p>提案運用 1000 萬預算,規劃 2025 年 7 至 9 月(為期兩個月)的整合行銷活動,鎖定 20～29 歲年輕族群為主要溝通對象,設計一系列行銷活動,提升品牌在年輕消費者心中的心佔率。</p>
+        <h2>設計過程</h2>
+        <p>我一開始的想法是整台購物車就是機器人，可以幫忙拿東西或帶人去找商品。組內討論後認為建置成本與技術都不可行，因此改為裝在購物車上的助理。「拿不到貨架上的東西」這個問題仍沒有解決；討論後我們加入購物車上直接結帳的功能，順便解決結帳的麻煩。</p>
+        <p>流程：草圖 → 教授回饋（介面改善、語音支援、自助結帳）→ 介面 UI → 用 Gemini 自訂 Gem 做語音互動原型 → 情境照片 → 實體模型 → 海報。</p>
 
-        <h2>我的角色</h2>
-        <p>STP 分析</p>
-        <p>視覺設計</p>
-        <p>活動發想</p>
+        <h2>草圖</h2>
+        <img src="cartie-1.jpg" alt="Sketch">
 
-        <img src="4-1.png" alt="Advertising & PR">
-      `,
-      ko: `
-        <h2>배경</h2>
-        <p>클라이언트는 대만의 유명 탄산음료 브랜드로, 미국식 루트비어를 대만에 처음 들여와 현지화하여 국민 음료로 자리잡았습니다. 1950년대 대만 경제 성장과 함께 성장하며 지역 문화 깊숙이 자리잡았고, 건강 효능에 대한 도시전설까지 만들어낼 정도로 사랑받았습니다. 하지만 최근 몇 년간 소비자 취향 변화와 Z세대의 새로운 트렌드 추구로 인해 매출이 정체되고 있습니다.</p>
+        <h2>介面</h2>
+        <img src="cartie-2.jpg" alt="Interface">
+        <img src="cartie-3.jpg" alt="Interface">
 
-        <h2>과제</h2>
-        <p>오랜 역사를 가진 브랜드의 향수 어린 정체성을 유지하면서, 어떻게 젊은 소비자들의 관심을 다시 이끌어낼 수 있을까?</p>
+        <h2>情境</h2>
+        <img src="cartie-4.jpg" alt="Scenario photos">
 
-        <h2>진행 방식</h2>
-        <p>2025년 7월부터 9월까지 두 달간, 1000만 대만달러 예산으로 20~29세 소비자를 타깃으로 한 마케팅 캠페인을 제안했습니다. 브랜드의 향수 자산을 유지하면서도 젊은 세대에게 매력적으로 다가갈 수 있도록 통합 마케팅 활동을 설계했습니다.</p>
+        <h2>情境影片</h2>
+        <video controls preload="metadata" poster="cartie-scenario-poster.jpg" playsinline>
+          <source src="cartie-scenario-web.mp4" type="video/mp4">
+        </video>
+        <p>由組員以 AI 生成的 Cartie 購物情境模擬影片。</p>
 
-        <h2>담당 업무</h2>
-        <p>STP 분석</p>
-        <p>비주얼 디자인</p>
-        <p>캠페인 기획</p>
 
-        <img src="4-1.png" alt="Advertising & PR">
+        <h2>原型與海報</h2>
+        <img src="cartie-5.jpg" alt="Prototype">
+        <img src="cartie-7.jpg" alt="Physical mockup">
+        <img src="cartie-6.jpg" alt="Poster">
       `,
     },
-    role: { en: 'STP Analysis, Visual Design, Campaign Ideation', zh: 'STP 分析、視覺設計、活動發想', ko: 'STP 분석, 비주얼 디자인, 캠페인 기획' },
-    tags: ['Advertising', 'PR', 'Marketing Strategy'],
-    link: 'https://drive.google.com/file/d/1H59ItMNxAhWkqXyoPBl_VXmRoF-oAgOS/view?usp=sharing',
+    role: { en: 'Function Ideation, Interface Design, Physical Mockup', zh: '功能發想、介面設計、實體模型製作' },
+    tags: ['HAII', 'Robot Design', 'Voice Interaction', 'Prototype'],
+    link: '',
     images: [],
   },
-  'adv-02': {
-    category: { en: 'Advertising & PR', zh: '公關廣告', ko: '광고 및 PR' },
-    title: { en: '55688 — More Than Just a Cab, Your Everyday Lifesaver', zh: '55688 — 不只 CAB，更是生活救星', ko: '55688 - 단순한 택시가 아닌, 일상의 든든한 조력자' },
+
+  'uiux-05': {
+    category: { en: 'UI/UX Concept', zh: 'UI/UX 概念' },
+    title: { en: 'Culture Coin App — Redesign', zh: '文化幣 APP Redesign' },
     desc: {
-      en: 'An annual PR campaign proposal repositioning Taiwan\'s largest taxi platform as an all-in-one lifestyle app for Gen Z.',
-      zh: '一份年度公關企劃提案，將台灣最大計程車平台重新定位為 Z 世代的全方位生活服務 App。',
-      ko: '대만 최대 택시 플랫폼을 Z세대를 위한 올인원 라이프스타일 앱으로 재포지셔닝하는 연간 PR 캠페인 제안입니다.',
+      en: 'A redesign of the Culture Coin app, rebuilding the payment flow and the information architecture of the merchant map.',
+      zh: '重新設計文化幣 APP，改善付款流程與可使用文化幣商家地圖的資訊架構。',
     },
     overview: {
       en: `
+        <h2>Role</h2>
+        <p>Questionnaire design, payment flow and merchant-map filter redesign, final presentation (group project)</p>
+
         <h2>Background</h2>
-        <p>55688 is Taiwan's largest taxi platform with over 7.2 million registered members, built on two decades of trust as a traditional cab-hailing service. In recent years, the brand expanded into a lifestyle service platform — integrating diverse ride options, moving services, laundry, and more — under the positioning "Make your life easier." However, qualitative interviews revealed a communication gap: younger consumers still associate 55688 with traditional yellow cabs and are largely unaware of its broader lifestyle services.</p>
+        <p>I often use Culture Coin to buy tickets and found the payment flow frustrating. After running a questionnaire and interviews, we found the problem was bigger than payment: the app's information architecture made it hard to discover interested shops that accept Culture Coin, since the map could only show nearby stores.</p>
 
-        <h2>Core Message</h2>
-        <p>"More Than Just a Cab, Your Everyday Lifesaver" — reframing 55688 from a transportation tool into an all-in-one lifestyle companion for Gen Z.</p>
-
-        <h2>Target Audience</h2>
-        <p>Gen Z consumers aged 20–35 who value time autonomy and convenience, and rely on digital tools and apps to solve everyday tasks efficiently.</p>
-
-        <h2>Strategy & Execution</h2>
-        <p><strong>Phase 1 — "叫叫 CAB":</strong> Built brand awareness of 55688's diverse vehicle options through a "Taxi Encyclopedia" social campaign and an in-app stamp-collecting activity to drive engagement.</p>
-        <p><strong>Phase 2 — "Call A Backup":</strong> Deepened service awareness through illustrator collaborations, a laziness-level personality quiz, and an offline "Lazy Confession Booth" pop-up activation to generate media buzz.</p>
-        <p><strong>Phase 3 — "Chat And Book-it":</strong> Drove app downloads through a Chatbot-powered lifestyle assistant and KOL/community collaborations to sustain momentum from earlier phases.</p>
-
-        <h2>My Role</h2>
-        <p>Worked collaboratively with the full team on research, analysis, and campaign ideation from start to finish.</p>
-
-        <h2>Expected Outcomes</h2>
-        <p>Projected a 15%+ increase in ride orders, 5%+ growth in lifestyle service adoption, and stronger owned-media community engagement and media relationships.</p>
-        
-        <img src="5-1.png" alt="Advertising & PR">
-        `,
-      zh: `
-        <h2>專案背景</h2>
-        <p>55688 深耕台灣市場二十餘年，擁有超過 720 萬會員，是台灣最具規模的計程車服務品牌。近年集團轉型為生活服務媒合平台，整合多元計程車、搬家、清潔等服務，主打「Make your life easier」的品牌定位。然而透過質性訪談發現，年輕世代對品牌的印象仍停留在傳統小黃計程車，普遍不知道 55688 APP 已整合多元生活服務。</p>
-
-        <h2>核心訊息</h2>
-        <p>「不只 CAB，更是生活救星」——將 55688 從單純的叫車工具，重新定位為 Z 世代日常生活的全方位好幫手。</p>
-
-        <h2>目標受眾</h2>
-        <p>20～35 歲的 Z 世代，重視生活品質與時間自主性，習慣透過數位工具與 APP 解決生活鎖事。</p>
-
-        <h2>執行策略</h2>
-        <p><strong>第一階段「叫叫 CAB」：</strong>透過「計程車圖鑑」社群宣傳與 APP 內集章活動，建立品牌擁有多元計程車的印象。</p>
-        <p><strong>第二階段「Call A Backup」：</strong>透過插畫家合作、懶惰程度分級心理測驗，以及線下「懶惰告解亭」實體活動，強化品牌服務多樣性的認知並創造媒體議題。</p>
-        <p><strong>第三階段「Chat And Book-it」：</strong>透過 Chatbot 智慧管家與 KOL、社團合作，推動 APP 下載並收攏前期操作的延續效應。</p>
-
-        <h2>我的角色</h2>
-        <p>與團隊成員一起從研究、分析到活動發想全程共同合作完成。</p>
-
-        <h2>預期效益</h2>
-        <p>預估叫車訂單量提升 15% 以上、生活服務使用率成長 5% 以上，並強化品牌自有社群經營與媒體關係。</p>
-
-        <img src="5-1.png" alt="Advertising & PR">
-      `,
-      ko: `
-        <h2>배경</h2>
-        <p>55688은 대만 최대 규모의 택시 플랫폼으로, 720만 명이 넘는 회원을 보유하고 있으며 20여 년간 전통적인 택시 호출 서비스로 신뢰를 쌓아왔습니다. 최근 몇 년간 브랜드는 다양한 차량 옵션, 이사, 세탁 등을 통합한 생활 서비스 플랫폼으로 확장하며 "Make your life easier"라는 포지셔닝을 내세웠습니다. 하지만 정성 조사 결과, 젊은 소비자들은 여전히 55688을 전통적인 노란 택시로 인식하고 있으며, 확장된 생활 서비스에 대해서는 거의 알지 못한다는 소통 격차가 드러났습니다.</p>
-
-        <h2>핵심 메시지</h2>
-        <p>"단순한 택시가 아닌, 일상의 든든한 조력자" — 55688을 이동 수단에서 Z세대를 위한 올인원 라이프스타일 파트너로 재포지셔닝합니다.</p>
-
-        <h2>타겟 오디언스</h2>
-        <p>시간의 자율성과 편리함을 중시하며, 디지털 도구와 앱으로 일상을 효율적으로 해결하는 20~35세 Z세대.</p>
-
-        <h2>전략 및 실행</h2>
-        <p><strong>1단계 "叫叫 CAB":</strong> "택시 도감" 소셜 캠페인과 앱 내 스탬프 수집 이벤트를 통해 55688의 다양한 차량 옵션에 대한 브랜드 인지도를 구축했습니다.</p>
-        <p><strong>2단계 "Call A Backup":</strong> 일러스트레이터 협업, 게으름 정도 성격 테스트, 오프라인 "게으름 고백 부스" 팝업 활동을 통해 서비스 인지도를 심화하고 미디어 화제성을 만들었습니다.</p>
-        <p><strong>3단계 "Chat And Book-it":</strong> 챗봇 기반 라이프스타일 어시스턴트와 KOL·커뮤니티 협업을 통해 앱 다운로드를 견인하고 이전 단계의 효과를 지속시켰습니다.</p>
-
-        <h2>담당 업무</h2>
-        <p>리서치, 분석, 캠페인 기획까지 팀 전체와 함께 처음부터 끝까지 협업했습니다.</p>
-
-        <h2>기대 효과</h2>
-        <p>탑승 주문량 15% 이상 증가, 생활 서비스 이용률 5% 이상 성장, 자체 소셜 커뮤니티 운영 및 미디어 관계 강화를 예상합니다.</p>
-
-        <img src="5-1.png" alt="Advertising & PR">
-      `,
-    },
-    role: { en: 'Team Collaboration — Research, Analysis, Campaign Ideation', zh: '團隊共同合作 — 研究、分析、活動發想', ko: '팀 협업 - 리서치, 분석, 캠페인 기획' },
-    tags: ['Advertising', 'PR', 'Marketing Strategy'],
-    link: 'https://drive.google.com/file/d/1M9cGyNcv0-jCQ2o7a_x_umL1Bct5HlNa/view?usp=drive_link',
-    images: [],
-  },
-  'adv-02': {
-    category: { en: 'Advertising & PR', zh: '公關廣告', ko: '광고 및 PR' },
-    title: { en: '55688 — More Than Just a Cab, Your Everyday Lifesaver', zh: '55688 — 不只 CAB，更是生活救星', ko: '55688 - 단순한 택시가 아닌, 일상의 든든한 조력자' },
-    desc: {
-      en: "An annual PR campaign proposal repositioning Taiwan's largest taxi platform as an all-in-one lifestyle companion for Gen Z.",
-      zh: '一份年度公關企劃提案，將台灣最大計程車平台重新定位為 Z 世代的全方位生活好幫手。',
-      ko: '대만 최대 택시 플랫폼을 Z세대를 위한 올인원 라이프스타일 파트너로 재포지셔닝하는 연간 PR 캠페인 제안입니다.',
-    },
-    overview: {
-      en: `
-        <h2>Background</h2>
-        <p>55688 is Taiwan's largest taxi platform with over 7.2 million registered members, built on two decades of trust as a traditional cab-hailing service. In recent years, the brand expanded into a lifestyle service platform — integrating diverse ride options, moving services, laundry, and more — under the positioning "Make your life easier." However, qualitative interviews revealed a communication gap: younger consumers still associate 55688 with traditional yellow cabs and are largely unaware of its broader lifestyle services.</p>
-
-        <h2>Core Message</h2>
-        <p>"More Than Just a Cab, Your Everyday Lifesaver" — reframing 55688 from a transportation tool into an all-in-one lifestyle companion for Gen Z.</p>
-
-        <h2>Target Audience</h2>
-        <p>Gen Z consumers aged 20–35 who value time autonomy and convenience, and rely on digital tools and apps to solve everyday tasks efficiently.</p>
-
-        <h2>Strategy & Execution</h2>
-        <p><strong>Phase 1 — "叫叫 CAB":</strong> Built brand awareness of 55688's diverse vehicle options through a "Taxi Encyclopedia" social campaign and an in-app stamp-collecting activity to drive engagement.</p>
-        <p><strong>Phase 2 — "Call A Backup":</strong> Deepened service awareness through illustrator collaborations, a laziness-level personality quiz, and an offline "Lazy Confession Booth" pop-up activation to generate media buzz.</p>
-        <p><strong>Phase 3 — "Chat And Book-it":</strong> Drove app downloads through a Chatbot-powered lifestyle assistant and KOL/community collaborations to sustain momentum from earlier phases.</p>
-
-        <h2>My Role</h2>
-        <p>Collaborated with the full team on every stage of the proposal, from research and analysis to strategy and campaign ideation, through group brainstorming sessions.</p>
+        <h2>What I Did</h2>
+        <p>Designed the questionnaire.</p>
+        <p>Based on the questionnaire results organized by teammates, redesigned the payment flow.</p>
+        <p>Redesigned the information architecture of the filter for the Culture Coin merchant map.</p>
+        <p>Prepared the slides and presented the project.</p>
 
         <h2>Outcome</h2>
-        <p>Projected a 15%+ increase in ride orders, 5%+ growth in lifestyle service adoption, and stronger owned-media community engagement and media relationships.</p>
+        <p>Survey responses suggested that adding the filter noticeably improved user satisfaction. It taught me that the problem I first assumed was only a small part of the real one.</p>
       `,
       zh: `
+        <h2>Role</h2>
+        <p>問卷設計、付款流程與商家地圖 filter 重新設計、簡報與 present（小組作業）</p>
+
         <h2>專案背景</h2>
-        <p>55688 深耕台灣市場二十餘年，擁有超過 720 萬會員，是台灣最具規模的計程車服務品牌。近年集團轉型為生活服務媒合平台，整合多元計程車、搬家、清潔等服務，主打「Make your life easier」的品牌定位。然而透過質性訪談發現，年輕世代對品牌的印象仍停留在傳統小黃計程車，普遍不知道 55688 APP 已整合多元生活服務。</p>
+        <p>我自己常用文化幣買票，覺得付款流程不好用。進行問卷與訪談後發現，問題不只是付款：APP 的資訊架構也不好，地圖只能查附近店家，很難找到有興趣又能使用文化幣的店家。</p>
 
-        <h2>核心訊息</h2>
-        <p>「不只 CAB，更是生活救星」——將 55688 從單純的叫車工具，重新定位為 Z 世代日常生活的全方位好幫手。</p>
-
-        <h2>目標受眾</h2>
-        <p>20～35 歲的 Z 世代，重視生活品質與時間自主性，習慣透過數位工具與 APP 解決生活鎖事。</p>
-
-        <h2>執行策略</h2>
-        <p><strong>第一階段「叫叫 CAB」：</strong>透過「計程車圖鑑」社群宣傳與 APP 內集章活動，建立品牌擁有多元計程車的印象。</p>
-        <p><strong>第二階段「Call A Backup」：</strong>透過插畫家合作、懶惰程度分級心理測驗，以及線下「懶惰告解亭」實體活動，強化品牌服務多樣性的認知並創造媒體議題。</p>
-        <p><strong>第三階段「Chat And Book-it」：</strong>透過 Chatbot 智慧管家與 KOL、社團合作，推動 APP 下載並收攏前期操作的延續效應。</p>
-
-        <h2>我的角色</h2>
-        <p>與團隊全程共同參與，從研究分析到策略發想、活動企劃，都是透過小組共同腦力激盪完成。</p>
+        <h2>我的工作</h2>
+        <p>設計問卷。</p>
+        <p>根據組員整理的問卷成果，重新設計付款流程。</p>
+        <p>重新設計文化幣適用商家地圖的 filter 資訊架構。</p>
+        <p>製作簡報並負責 present。</p>
 
         <h2>成果</h2>
-        <p>預估叫車訂單量提升 15% 以上、生活服務使用率成長 5% 以上，並強化品牌自有社群經營與媒體關係。</p>
-      `,
-      ko: `
-        <h2>배경</h2>
-        <p>55688은 대만 최대 규모의 택시 플랫폼으로, 720만 명이 넘는 회원을 보유하고 있으며 20여 년간 전통적인 택시 호출 서비스로 신뢰를 쌓아왔습니다. 최근 몇 년간 브랜드는 다양한 차량 옵션, 이사, 세탁 등을 통합한 생활 서비스 플랫폼으로 확장하며 "Make your life easier"라는 포지셔닝을 내세웠습니다. 하지만 정성 조사 결과, 젊은 소비자들은 여전히 55688을 전통적인 노란 택시로 인식하고 있으며, 확장된 생활 서비스에 대해서는 거의 알지 못한다는 소통 격차가 드러났습니다.</p>
-
-        <h2>핵심 메시지</h2>
-        <p>"단순한 택시가 아닌, 일상의 든든한 조력자" — 55688을 이동 수단에서 Z세대를 위한 올인원 라이프스타일 파트너로 재포지셔닝합니다.</p>
-
-        <h2>타겟 오디언스</h2>
-        <p>시간의 자율성과 편리함을 중시하며, 디지털 도구와 앱으로 일상을 효율적으로 해결하는 20~35세 Z세대.</p>
-
-        <h2>전략 및 실행</h2>
-        <p><strong>1단계 "叫叫 CAB":</strong> "택시 도감" 소셜 캠페인과 앱 내 스탬프 수집 이벤트를 통해 55688의 다양한 차량 옵션에 대한 브랜드 인지도를 구축했습니다.</p>
-        <p><strong>2단계 "Call A Backup":</strong> 일러스트레이터 협업, 게으름 정도 성격 테스트, 오프라인 "게으름 고백 부스" 팝업 활동을 통해 서비스 인지도를 심화하고 미디어 화제성을 만들었습니다.</p>
-        <p><strong>3단계 "Chat And Book-it":</strong> 챗봇 기반 라이프스타일 어시스턴트와 KOL·커뮤니티 협업을 통해 앱 다운로드를 견인하고 이전 단계의 효과를 지속시켰습니다.</p>
-
-        <h2>담당 업무</h2>
-        <p>리서치부터 전략 수립, 캠페인 기획까지 전 과정을 팀 전체가 함께 브레인스토밍하며 진행했습니다.</p>
-
-        <h2>성과</h2>
-        <p>탑승 주문량 15% 이상 증가, 생활 서비스 이용률 5% 이상 성장, 자체 소셜 커뮤니티 운영 및 미디어 관계 강화를 예상합니다.</p>
+        <p>問卷回覆顯示，加上 filter 功能後使用者滿意度提升不少。這個專案讓我體會到，自己原本以為的問題，其實只是整體問題的一小部分。</p>
       `,
     },
-    role: { en: 'Collaborative — Research, Strategy & Campaign Ideation (Team Brainstorming)', zh: '團隊共同協作 — 研究分析、策略與活動發想（小組共同腦力激盪）', ko: '팀 협업 - 리서치, 전략 및 캠페인 기획 (팀 브레인스토밍)' },
-    tags: ['Advertising', 'PR', 'Marketing Strategy'],
-    link: '#',
+    role: { en: 'Survey Design, Information Architecture, Presenter', zh: '問卷設計、資訊架構、簡報與 present' },
+    tags: ['Redesign', 'Survey', 'Information Architecture', 'Figma'],
+    link: '',
     images: [],
   },
-  'adv-02': {
-    category: { en: 'Advertising & PR', zh: '公關廣告', ko: '광고 및 PR' },
-    title: { en: '55688 — More Than Just a Cab, Your Everyday Lifesaver', zh: '55688 — 不只 CAB，更是生活救星', ko: '55688 - 단순한 택시가 아닌, 일상의 든든한 조력자' },
+
+  'research-01': {
+    category: { en: 'HCI Research', zh: 'HCI 研究' },
+    title: { en: 'Spatial Intent Grounding — Sketch + Speech for Clarifying Spatial Intent', zh: 'Spatial Intent Grounding — 草圖加語音釐清空間意圖' },
     desc: {
-      en: 'An annual PR campaign proposal repositioning 55688 from a traditional taxi service into an all-in-one lifestyle platform for Gen Z.',
-      zh: '一份年度公關企劃提案，將 55688 從傳統計程車服務重新定位為 Z 世代的全方位生活服務平台。',
-      ko: '55688을 전통적인 택시 서비스에서 Z세대를 위한 올인원 라이프스타일 플랫폼으로 재포지셔닝하는 연간 PR 캠페인 제안입니다.',
+      en: 'An interaction concept that combines sketching and speech to clarify vague spatial instructions given to AI, studied through a Wizard-of-Oz user study.',
+      zh: '結合草圖與語音，釐清使用者對 AI 模糊空間指令的互動概念，並以 Wizard-of-Oz 方式進行使用者研究。',
     },
     overview: {
       en: `
-        <h2>Background</h2>
-        <p>55688 is Taiwan's largest taxi platform with over 7.2 million registered members, built on two decades of trust as a traditional cab-hailing service. In recent years, the brand expanded into a lifestyle service platform — integrating diverse ride options, moving services, laundry, and more — under the positioning "Make your life easier." However, qualitative interviews revealed a communication gap: younger consumers still associate 55688 with traditional yellow cabs and are largely unaware of its broader lifestyle services.</p>
+        <h2>Role</h2>
+        <p>Independent project: problem framing, prototype redrawing, user study design, interview analysis and paper writing</p>
 
-        <h2>Core Message</h2>
-        <p>"More Than Just a Cab, Your Everyday Lifesaver" — reframing 55688 from a transportation tool into an all-in-one lifestyle companion for Gen Z.</p>
+        <h2>Problem</h2>
+        <p>While using AI myself, I noticed that an instruction like "a little to the left" cannot be understood. This gap between what people mean spatially and what AI can interpret became the starting point.</p>
 
-        <h2>Target Audience</h2>
-        <p>Gen Z consumers aged 20–35 who value time autonomy and convenience, and rely on digital tools and apps to solve everyday tasks efficiently.</p>
+        <h2>Concept</h2>
+        <p><strong>Spatial Anchoring</strong></p>
+        <p><strong>Intent Probing</strong></p>
+        <p><strong>Progressive Refinement</strong></p>
+        <p>Users sketch and speak together, and the system narrows down what they mean step by step.</p>
 
-        <h2>Strategy & Execution</h2>
-        <p>A six-month, NT$3.6 million integrated campaign across three phases:</p>
-        <p><strong>Phase 1 — "叫叫 CAB":</strong> Built brand awareness of 55688's diverse vehicle options through a "Taxi Encyclopedia" social campaign and an in-app stamp-collecting activity to drive engagement.</p>
-        <p><strong>Phase 2 — "Call A Backup":</strong> Deepened service awareness through illustrator collaborations, a laziness-level personality quiz, and an offline "Lazy Confession Booth" pop-up activation to generate media buzz.</p>
-        <p><strong>Phase 3 — "Chat And Book-it":</strong> Drove app downloads through a Chatbot-powered lifestyle assistant and KOL/community collaborations to sustain momentum from earlier phases.</p>
-
-        <h2>Outcome</h2>
-        <p>Projected a 15%+ increase in ride orders, 5%+ growth in lifestyle service adoption, and stronger owned-media community engagement and media relationships.</p>
+        <h2>Method</h2>
+        <p>I did not have the means to integrate a real AI model, so I redrew interface pages as a prototype and ran a Wizard-of-Oz user study. I analyzed pilot interviews, used the NASA-TLX scale after discussing how to apply it with my advisor, and wrote a short paper in ACM format. This is an interaction concept tested with a prototype, not a built AI system.</p>
       `,
       zh: `
-        <h2>專案背景</h2>
-        <p>55688 深耕台灣市場二十餘年,擁有超過 720 萬會員,是台灣最具規模的計程車服務品牌。近年集團轉型為生活服務媒合平台,整合多元計程車、搬家、清潔等服務,主打「Make your life easier」的品牌定位。然而透過質性訪談發現,年輕世代對品牌的印象仍停留在傳統小黃計程車,普遍不知道 55688 APP 已整合多元生活服務。</p>
+        <h2>Role</h2>
+        <p>獨立完成：問題發想、重繪頁面原型、使用者研究設計、訪談分析、論文撰寫</p>
 
-        <h2>核心訊息</h2>
-        <p>「不只 CAB,更是生活救星」——將 55688 從單純的叫車工具,重新定位為 Z 世代日常生活的全方位好幫手。</p>
+        <h2>問題意識</h2>
+        <p>我在使用 AI 時發現，「往左一點點」這類空間指令無法被理解。人想表達的空間意圖和 AI 能理解的內容之間存在落差，這就是這個專案的起點。</p>
 
-        <h2>目標受眾</h2>
-        <p>20～35 歲的 Z 世代,重視生活品質與時間自主性,習慣透過數位工具與 APP 解決生活鎖事。</p>
+        <h2>概念</h2>
+        <p><strong>Spatial Anchoring</strong></p>
+        <p><strong>Intent Probing</strong></p>
+        <p><strong>Progressive Refinement</strong></p>
+        <p>使用者同時用草圖與語音表達，系統再逐步釐清他想表達的意思。</p>
 
-        <h2>執行策略</h2>
-        <p>規劃為期半年、預算新台幣 360 萬元的三階段整合行銷活動:</p>
-        <p><strong>第一階段「叫叫 CAB」：</strong>透過「計程車圖鑑」社群宣傳與 APP 內集章活動,建立品牌擁有多元計程車的印象。</p>
-        <p><strong>第二階段「Call A Backup」：</strong>透過插畫家合作、懶惰程度分級心理測驗,以及線下「懶惰告解亭」實體活動,強化品牌服務多樣性的認知並創造媒體議題。</p>
-        <p><strong>第三階段「Chat And Book-it」：</strong>透過 Chatbot 智慧管家與 KOL、社團合作,推動 APP 下載並收攏前期操作的延續效應。</p>
-
-        <h2>預期效益</h2>
-        <p>預估叫車訂單量提升 15% 以上、生活服務使用率成長 5% 以上,並強化品牌自有社群經營與媒體關係。</p>
-      `,
-      ko: `
-        <h2>배경</h2>
-        <p>55688은 대만 최대 규모의 택시 플랫폼으로, 720만 명이 넘는 회원을 보유하고 있으며 20여 년간 전통적인 택시 호출 서비스로 신뢰를 쌓아왔습니다. 최근 몇 년간 브랜드는 다양한 차량 옵션, 이사, 세탁 등을 통합한 생활 서비스 플랫폼으로 확장하며 "Make your life easier"라는 포지셔닝을 내세웠습니다. 하지만 정성 조사 결과, 젊은 소비자들은 여전히 55688을 전통적인 노란 택시로 인식하고 있으며, 확장된 생활 서비스에 대해서는 거의 알지 못한다는 소통 격차가 드러났습니다.</p>
-
-        <h2>핵심 메시지</h2>
-        <p>"단순한 택시가 아닌, 일상의 든든한 조력자" — 55688을 이동 수단에서 Z세대를 위한 올인원 라이프스타일 파트너로 재포지셔닝합니다.</p>
-
-        <h2>타겟 오디언스</h2>
-        <p>시간의 자율성과 편리함을 중시하며, 디지털 도구와 앱으로 일상을 효율적으로 해결하는 20~35세 Z세대.</p>
-
-        <h2>전략 및 실행</h2>
-        <p>6개월간, 대만달러 360만 원 예산으로 진행되는 3단계 통합 캠페인:</p>
-        <p><strong>1단계 "叫叫 CAB":</strong> "택시 도감" 소셜 캠페인과 앱 내 스탬프 수집 이벤트를 통해 55688의 다양한 차량 옵션에 대한 브랜드 인지도를 구축했습니다.</p>
-        <p><strong>2단계 "Call A Backup":</strong> 일러스트레이터 협업, 게으름 정도 성격 테스트, 오프라인 "게으름 고백 부스" 팝업 활동을 통해 서비스 인지도를 심화하고 미디어 화제성을 만들었습니다.</p>
-        <p><strong>3단계 "Chat And Book-it":</strong> 챗봇 기반 라이프스타일 어시스턴트와 KOL·커뮤니티 협업을 통해 앱 다운로드를 견인하고 이전 단계의 효과를 지속시켰습니다.</p>
-
-        <h2>기대 효과</h2>
-        <p>탑승 주문량 15% 이상 증가, 생활 서비스 이용률 5% 이상 성장, 자체 소셜 커뮤니티 운영 및 미디어 관계 강화를 예상합니다.</p>
+        <h2>研究方法</h2>
+        <p>因為沒有能力串接真正的 AI，我重繪介面頁面做成原型，以 Wizard-of-Oz 方式進行使用者研究，分析前導訪談，並在與老師討論量表用法後使用 NASA 量表，最後以 ACM 格式撰寫短篇論文。這是以原型驗證的互動概念，並非實際串接 AI 的完整系統。</p>
       `,
     },
-    role: { en: 'Collaborative team brainstorming — joint analysis and strategy development', zh: '全組共同發想 — 分析與企劃皆為團隊共同討論完成', ko: '팀 공동 브레인스토밍 - 분석 및 전략을 팀 전체가 함께 진행' },
-    tags: ['Advertising', 'PR', 'Marketing Strategy'],
-    link: '#',
+    role: { en: 'Problem Framing, Prototype, User Study, Paper Writing', zh: '問題發想、原型、使用者研究、論文撰寫' },
+    tags: ['HCI', 'Wizard-of-Oz', 'User Study', 'ACM Paper'],
+    link: '',
     images: [],
   },
-  'photo-01': {
-    category: { en: 'Photography', zh: '攝影', ko: '사진' },
-    title: { en: 'Photography', zh: '攝影作品', ko: '사진 작품' },
-    desc: { en: 'A collection of my photography work.', zh: '我的攝影作品集。', ko: '사진 작품 모음.' },
-    overview: { en: 'Describe your photography style here.', zh: '描述你的攝影風格與這系列作品的主題。', ko: '사진 스타일을 설명하세요.' },
-    role: { en: 'Photographer', zh: '攝影師', ko: '사진작가' },
-    tags: ['Photography', 'Portrait', 'Editing'],
-    link: '#',
+
+  'proto-01': {
+    category: { en: 'UI/UX Concept', zh: 'UI/UX 概念' },
+    title: { en: 'Dream Pulse — a Sleep-Aware Smart Lamp', zh: 'Dream Pulse — 睡眠感應智慧燈' },
+    desc: {
+      en: 'An Arduino smart-home prototype that reads bed presence and heart rate to dim, switch off and restore the bedroom light by itself.',
+      zh: '用 Arduino 做的智慧居家原型，透過上下床與心率偵測，自動調暗、關閉與恢復臥室燈光。',
+    },
+    overview: {
+      en: `
+        <h2>Role</h2>
+        <p>UX flow design, Arduino model assembly and software (Multimedia Networks final project, 3 members)</p>
+
+        <h2>Background</h2>
+        <div class="dp-cards"><div class="dp-card"><div class="dp-title">Ageing population</div><ul><li>Sub-healthy and elderly people living alone</li><li>Higher risk when moving around at night</li><li>High digital barrier to operating devices</li></ul></div><div class="dp-card"><div class="dp-title">Existing smart homes</div><ul><li>Mostly focus on device control and convenience</li><li>Little integration with personal health status</li></ul></div></div>
+        <p class="dp-goal">→ A home system that integrates health data with the living environment</p>
+
+        <h2>Concept</h2>
+        <div class="dp-cards"><div class="dp-card"><div class="dp-title">Data integration</div><ul><li>Non-invasive sensing captures data</li><li>Environment sensors monitor the room</li><li>Builds a personal health and environment model</li></ul></div><div class="dp-card"><div class="dp-title">Proactive optimization</div><ul><li>Adjusts the environment to the user's physiological state</li><li>Learns user preferences</li></ul></div><div class="dp-card"><div class="dp-title">Visible health</div><ul><li>Visual charts</li><li>Alert system that notifies users of unusual health status</li></ul></div></div>
+
+        <h2>Use Scenarios</h2>
+        <div class="dp-flow"><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 38V12M6 30h36v8M42 30v-6a5 5 0 0 0-5-5H20v11"/><circle cx="13" cy="24" r="3.5"/></svg><span>Gets into bed at night</span></div><div class="dp-arrow">→</div><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".55"><path d="M18 34v-3c-4-2-7-6-7-11a13 13 0 0 1 26 0c0 5-3 9-7 11v3zM19 40h10M21 44h6"/></svg><span>Bedroom light dims</span></div></div><div class="dp-flow"><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 26h9l4-9 6 17 5-12 3 4h13"/><path d="M24 10c-2-4-9-3-9 2 0 4 5 7 9 10 4-3 9-6 9-10 0-5-7-6-9-2z" opacity=".0"/></svg><span>Heart rate drops into the normal sleeping range</span></div><div class="dp-arrow">→</div><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".3"><path d="M18 34v-3c-4-2-7-6-7-11a13 13 0 0 1 26 0c0 5-3 9-7 11v3zM19 40h10M21 44h6"/></svg><span>Bedroom light turns off</span></div></div><div class="dp-flow"><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 38V12M6 30h36v8M42 30v-6a5 5 0 0 0-5-5H20v11"/><circle cx="13" cy="24" r="3.5"/></svg><span>Gets out of bed (night wake-up or morning)</span></div><div class="dp-arrow">→</div><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 34v-3c-4-2-7-6-7-11a13 13 0 0 1 26 0c0 5-3 9-7 11v3zM19 40h10M21 44h6"/></svg><span>Soft night light guides the way and prevents falls; bright light wakes the user in the morning</span></div></div><div class="dp-flow"><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="17" y="6" width="14" height="22" rx="7"/><path d="M10 22a14 14 0 0 0 28 0M24 36v7M17 43h14"/></svg><span>Says open / close, or claps</span></div><div class="dp-arrow">→</div><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 34v-3c-4-2-7-6-7-11a13 13 0 0 1 26 0c0 5-3 9-7 11v3zM19 40h10M21 44h6"/></svg><span>All lights turn on or off</span></div></div>
+
+        <h2>How It Works</h2>
+        <p><strong>Bed presence (FSR pressure sensor)</strong> — when the user gets into bed, the light dims to a soft 10%; when the user leaves the bed, it returns to 100% for safe night-time lighting.</p>
+        <p><strong>Sleep detection (heart-rate sensor)</strong> — the system counts heartbeats over 6 seconds; a clear drop (for example fewer than 10 beats in 6 seconds) is treated as falling asleep and the light is turned fully off.</p>
+        <p><strong>Clap control (microphone)</strong> — the analog microphone input recognizes clapping to switch the light on or off.</p>
+        <p><strong>Smooth dimming</strong> — all brightness changes fade gradually to avoid sudden bright or dark transitions.</p>
+        <video controls preload="metadata" poster="dreampulse-demo-poster.jpg" playsinline style="max-width:340px;margin:1.5rem auto;"><source src="dreampulse-demo-en-web.mp4" type="video/mp4"></video>
+
+        <h2>App Interface</h2>
+        <p>I also built an App Inventor interface with a light control button and Bluetooth connect and disconnect buttons. Its block logic enables the light button after a successful connection, sends a signal (O or X) when the button is pressed or a clap is received, and disables the button when the connection drops. Linking the app with the Arduino was not completed within the project time.</p>
+        <div class="dp-phone"><div class="dp-phone-top">BT List</div><div class="dp-btn dp-btn-main">Light control</div><div class="dp-btn">Connect Bluetooth</div><div class="dp-btn">Disconnect</div></div>
+        <img src="dreampulse-blocks.jpg" alt="App Inventor blocks">
+
+        <h2>Outcome</h2>
+        <p>The prototype worked in a live demonstration (see the demo video above): the sensors drove the lamp as designed.</p>
+
+        <h2>Next Steps</h2>
+        <p>Link the appliance with the app through a Bluetooth HC-05 module, and build a personal health and environment model that learns user preferences from the collected data.</p>
+      `,
+      zh: `
+        <h2>Role</h2>
+        <p>UX 流程設計、Arduino 模型組裝與軟體建立（多媒體網路期末企劃專案，三人小組）</p>
+
+        <h2>問題背景</h2>
+        <div class="dp-cards"><div class="dp-card"><div class="dp-title">人口高齡化</div><ul><li>亞健康或獨居長者</li><li>夜間活動的高風險</li><li>操作的數位門檻高</li></ul></div><div class="dp-card"><div class="dp-title">現有智慧家居</div><ul><li>主要專注於設備控制與生活便利</li><li>較少與個人健康狀態整合</li></ul></div></div>
+        <p class="dp-goal">→ 打造整合健康數據與居住環境的生活居家系統</p>
+
+        <h2>企劃概念</h2>
+        <div class="dp-cards"><div class="dp-card"><div class="dp-title">數據整合</div><ul><li>非侵入式感測捕捉數據</li><li>環境感測器監測環境</li><li>建立個人化的健康與環境模型</li></ul></div><div class="dp-card"><div class="dp-title">主動優化</div><ul><li>根據用戶的生理狀態調整環境</li><li>學習用戶偏好</li></ul></div><div class="dp-card"><div class="dp-title">可視化健康</div><ul><li>視覺化圖表</li><li>異常警示系統，及時提醒用戶注意健康狀況</li></ul></div></div>
+
+        <h2>使用情景</h2>
+        <div class="dp-flow"><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 38V12M6 30h36v8M42 30v-6a5 5 0 0 0-5-5H20v11"/><circle cx="13" cy="24" r="3.5"/></svg><span>使用者在夜間入睡時，系統偵測到上床</span></div><div class="dp-arrow">→</div><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".55"><path d="M18 34v-3c-4-2-7-6-7-11a13 13 0 0 1 26 0c0 5-3 9-7 11v3zM19 40h10M21 44h6"/></svg><span>調暗臥室燈光</span></div></div><div class="dp-flow"><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 26h9l4-9 6 17 5-12 3 4h13"/><path d="M24 10c-2-4-9-3-9 2 0 4 5 7 9 10 4-3 9-6 9-10 0-5-7-6-9-2z" opacity=".0"/></svg><span>心率下降至正常睡眠範圍</span></div><div class="dp-arrow">→</div><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".3"><path d="M18 34v-3c-4-2-7-6-7-11a13 13 0 0 1 26 0c0 5-3 9-7 11v3zM19 40h10M21 44h6"/></svg><span>關閉臥室燈光</span></div></div><div class="dp-flow"><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 38V12M6 30h36v8M42 30v-6a5 5 0 0 0-5-5H20v11"/><circle cx="13" cy="24" r="3.5"/></svg><span>系統偵測到使用者下床（半夜醒來或早晨起床）</span></div><div class="dp-arrow">→</div><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 34v-3c-4-2-7-6-7-11a13 13 0 0 1 26 0c0 5-3 9-7 11v3zM19 40h10M21 44h6"/></svg><span>柔和夜燈引導、防止跌倒；早晨以明亮燈光喚醒使用者</span></div></div><div class="dp-flow"><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="17" y="6" width="14" height="22" rx="7"/><path d="M10 22a14 14 0 0 0 28 0M24 36v7M17 43h14"/></svg><span>使用者說 open / close 或拍手</span></div><div class="dp-arrow">→</div><div class="dp-node"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 34v-3c-4-2-7-6-7-11a13 13 0 0 1 26 0c0 5-3 9-7 11v3zM19 40h10M21 44h6"/></svg><span>開啟或關閉全部的燈光</span></div></div>
+
+        <h2>技術執行</h2>
+        <p><strong>上下床偵測（FSR 壓力感測）</strong>：偵測到上床時，燈光自動調暗至 10% 柔和亮度；離開床面後恢復至 100% 亮度，提供夜間安全照明。</p>
+        <p><strong>心率判讀入睡（心率感測器）</strong>：持續統計 6 秒內的心跳次數，若顯著下降（例如 6 秒內少於 10 下）即視為入睡，自動完全關閉燈光。</p>
+        <p><strong>聲控燈光（拍手偵測）</strong>：用麥克風類比輸入辨識拍手聲的跳動特徵，以拍手開關燈光。</p>
+        <p><strong>平滑調光</strong>：所有亮度變化都以平滑方式過渡，避免突然變亮或變暗造成不適。</p>
+        <video controls preload="metadata" poster="dreampulse-demo-poster.jpg" playsinline style="max-width:340px;margin:1.5rem auto;"><source src="dreampulse-demo-zh-web.mp4" type="video/mp4"></video>
+
+        <h2>App 介面</h2>
+        <p>我另外用 App Inventor 做了控制介面，包含燈光控制按鈕、藍牙連線與斷開連線按鈕。程式邏輯：連線成功後啟用燈光按鈕；按下按鈕或收到拍手聲時傳送訊號（O 或 X）；連線中斷時停用按鈕。App 與 Arduino 的串接在專案時間內未能完成。</p>
+        <div class="dp-phone"><div class="dp-phone-top">BT List</div><div class="dp-btn dp-btn-main">燈光控制</div><div class="dp-btn">藍牙連線</div><div class="dp-btn">斷開連線</div></div>
+        <img src="dreampulse-blocks.jpg" alt="App Inventor blocks">
+
+        <h2>成果</h2>
+        <p>原型在現場展示中成功運作（見上方示範影片）：感測器能依設計驅動燈光。</p>
+
+        <h2>未來精進</h2>
+        <p>使用藍牙 HC-05 讓智慧家電與 App 介面連動，並建立個人化的健康與環境模型，從數據中學習用戶偏好。</p>
+      `,
+    },
+    role: { en: 'UX Flow, Arduino Assembly, Software', zh: 'UX 流程設計、Arduino 組裝、軟體' },
+    tags: ['Arduino', 'FSR Sensor', 'Heart-rate Sensor', 'App Inventor'],
+    link: '',
     images: [],
   },
+
+  'exhibit-01': {
+    category: { en: 'Exhibition', zh: '展覽創作' },
+    title: { en: 'life in mind — a Four-Screen Video Installation', zh: 'life in mind — 四面螢幕影像裝置' },
+    desc: {
+      en: 'A box with a screen on each of its four sides, each playing a video that shows one side of my mind.',
+      zh: '一個箱子，四面各有一個螢幕，播放四支影片，呈現我大腦的四個面向。',
+    },
+    overview: {
+      en: `
+        <h2>Role</h2>
+        <p>Co-creator (made with a friend); also President of ITlab, leading the exhibition</p>
+
+        <h2>Concept</h2>
+        <p>A box with a screen on each side plays four videos. Each video stands for one part of me, together showing four facets of my mind.</p>
+
+        <h2>Exhibition</h2>
+        <p>Shown at ITlab's 15th annual exhibition 《把自己塞進地球的方法》 (December 2024), which I led as ITlab President.</p>
+      `,
+      zh: `
+        <h2>Role</h2>
+        <p>共同創作（與一位朋友合作）；同時為 ITlab 主席，帶領本屆年展</p>
+
+        <h2>概念</h2>
+        <p>一個箱子，四面各有一個螢幕，播放四支影片。每支影片代表我的一個部分，合起來呈現我大腦的四個面向。</p>
+
+        <h2>展覽</h2>
+        <p>於 ITlab 第 15 屆年展《把自己塞進地球的方法》（2024 年 12 月）展出，該屆年展由我擔任主席帶領。</p>
+      `,
+    },
+    role: { en: 'Co-creator, Exhibition Lead', zh: '共同創作、年展主席' },
+    tags: ['Installation', 'Video', 'Exhibition'],
+    link: '',
+    images: [],
+  },
+
 };
 
 // ── OVERLAY ──
@@ -684,9 +655,9 @@ function openOverlay(projectId) {
   document.getElementById('overlayOverview').innerHTML = p.overview[lang] || p.overview.en;
   document.getElementById('overlayRole').textContent = p.role[lang] || p.role.en;
 
-  const overviewLabel = { en: 'Overview', zh: '專案概述', ko: '개요' };
-  const roleLabel = { en: 'My Role', zh: '我的角色', ko: '내 역할' };
-  const linkLabel = { en: 'View Full Project', zh: '查看完整專案', ko: '전체 프로젝트 보기' };
+  const overviewLabel = { en: 'Overview', zh: '專案概述' };
+  const roleLabel = { en: 'My Role', zh: '我的角色' };
+  const linkLabel = { en: 'View Full Project', zh: '查看完整專案' };
   document.getElementById('overlayOverviewLabel').textContent = overviewLabel[lang];
   document.getElementById('overlayRoleLabel').textContent = roleLabel[lang];
   document.getElementById('overlayLinkText').textContent = linkLabel[lang];
@@ -699,7 +670,9 @@ function openOverlay(projectId) {
     ? p.images.map(src => `<img src="${src}" alt="">`).join('')
     : '';
 
-  document.getElementById('overlayLink').href = p.link;
+  const linkEl = document.getElementById('overlayLink');
+  linkEl.href = p.link || '#';
+  linkEl.style.display = p.link ? '' : 'none';
 
   overlay.classList.add('open');
   document.body.style.overflow = 'hidden';
@@ -745,7 +718,7 @@ const translations = {
     'about.edu.label': 'Education',
     'about.edu.major': 'Department of Advertising',
     'about.edu.double': 'Double Major｜Digital Content & Technology',
-    'about.edu.minor': 'Minor｜Korean Language',
+    'about.edu.minor': 'Former Minor｜Korean Language & Literature (TOPIK I Level 2)',
     'about.stat1': 'Projects',
     'about.stat2': 'Years of internship',
     'projects.label': 'Selected Works',
@@ -753,17 +726,17 @@ const translations = {
     'projects.featured.badge': 'Graduation Project',
     'projects.featured.title': 'Graduation Project: Pathways in Bloom',
     'projects.featured.desc': 'Resilient frames, warm memories. An interactive journey through Taiwan’s flourishing ironwork heritage.',
-    'projects.uiux.01.title': 'Finance App Redesign',
+    'projects.uiux.01.title': 'Hua Nan Bank — Banking Tutorial Website',
     'projects.uiux.02.title': 'Undiscovered Taipei — App Redesign',
     'projects.uiux.03.title': 'HomeMate — a rental & roommate-matching app design',
-    'projects.prog.01.title': 'Taiwanese Famous Beverage Promotion Campaign',
-    'projects.graphic.01.title': 'Cafe Logo Design',
-    'projects.adv.01.title': 'Beverage Brand Revival — Marketing Proposal',
-    'projects.adv.02.title': '55688 — More Than Just a Cab, Your Everyday Lifesaver',
-    'projects.photo.01.title': 'Photography',
+    'projects.uiux.04.title': 'Cartie — a Shopping Assistant Robot for the Supermarket',
+    'projects.uiux.05.title': 'Culture Coin App — Redesign',
+    'projects.research.01.title': 'Spatial Intent Grounding — Sketch + Speech for Clarifying Spatial Intent',
+    'projects.proto.01.title': 'Dream Pulse — a Sleep-Aware Smart Lamp',
+    'projects.exhibit.01.title': 'life in mind — a Four-Screen Video Installation',
     'skills.label': 'Expertise',
     'skills.title': 'What I Do',
-    'skills.uxresearch': 'User interviews, usability testing, competitive analysis — turning real data into design decisions.',
+    'skills.uxresearch': 'Questionnaires and interviews, usability testing, information architecture, and a Wizard-of-Oz user study with interview analysis — turning findings into design decisions.',
     'skills.uidesign': 'Building refined visual languages, from component design to complete Design Systems.',
     'skills.adcampaign.title': 'Advertising & Campaign Strategy',
     'skills.adcampaign': 'Planning integrated PR and marketing campaigns — from audience insight to core message and execution.',
@@ -805,25 +778,25 @@ const translations = {
     'about.edu.label': '學歷 Education',
     'about.edu.major': '廣告學系',
     'about.edu.double': '雙主修｜數位內容與科技學士學位學程',
-    'about.edu.minor': '輔系｜韓國語文學系',
+    'about.edu.minor': '曾輔系｜韓國語文學系（TOPIK I 2級）',
     'about.stat1': '完成專案',
     'about.stat2': '實習年資經驗',
     'projects.label': '精選作品',
     'projects.title': '我的設計案例',
     'projects.featured.badge': '畢業專題',
     'projects.featured.title': '畢業專題展覽：阡陌．盛放',
-    'projects.featured.desc': '一句話簡短描述這個專案的核心內容。',
-    'projects.uiux.01.title': '金融 App 重新設計',
+    'projects.featured.desc': '以科技藝術重新詮釋台灣傳統鐵窗花，在光影與互動間重塑城市集體記憶。',
+    'projects.uiux.01.title': '華南銀行 行動銀行・網路銀行操作教學網站',
     'projects.uiux.02.title': '「現在玩台北」App Redesign',
     'projects.uiux.03.title': '居然有你 — 租屋與室友匹配 app 設計',
-    'projects.prog.01.title': '台灣知名飲料品牌行銷活動設計',
-    'projects.graphic.01.title': '電商平台視覺設計',
-    'projects.adv.01.title': '經典氣泡飲料品牌再造 — 行銷企劃提案',
-    'projects.adv.02.title': '55688 — 不只 CAB，更是生活救星',
-    'projects.photo.01.title': '攝影作品',
+    'projects.uiux.04.title': 'Cartie — 超市購物助理機器人',
+    'projects.uiux.05.title': '文化幣 APP Redesign',
+    'projects.research.01.title': 'Spatial Intent Grounding — 草圖加語音釐清空間意圖',
+    'projects.proto.01.title': 'Dream Pulse — 睡眠感應智慧燈',
+    'projects.exhibit.01.title': 'life in mind — 四面螢幕影像裝置',
     'skills.label': 'Expertise',
     'skills.title': '我能做什麼',
-    'skills.uxresearch': '使用者訪談、可用性測試、競品分析，將真實數據轉化為設計決策。',
+    'skills.uxresearch': '問卷與訪談、可用性測試、資訊架構，以及 Wizard-of-Oz 使用者研究與訪談分析，將研究發現轉化為設計決策。',
     'skills.uidesign': '建立精緻一致的視覺語言，從元件設計到完整的 Design System。',
     'skills.adcampaign.title': '廣告企劃',
     'skills.adcampaign': '規劃整合行銷與公關企劃，從受眾洞察到核心訊息與執行方案。',
@@ -845,66 +818,6 @@ const translations = {
     'footer.left': '© 2025 Sherry Liang. 保留所有權利。',
     'footer.right': '用心設計 · 細心打造',
   },
-  ko: {
-    'nav.about': '소개',
-    'nav.projects': '작업',
-    'nav.skills': '스킬',
-    'nav.contact': '연락',
-    'hero.eyebrow': 'UI/UX 디자이너 — 타이페이',
-    'hero.sub': '복잡한 문제를 직관적이고 아름다운 사용자 경험으로 전환합니다.',
-    'hero.status.label': '상태',
-    'hero.status.value': '협업 가능',
-    'hero.expertise.label': '전문 분야',
-    'hero.exp.label': '경력',
-    'hero.exp.value': '인턴십 2년+',
-    'about.label': 'About me',
-    'about.headline': '소개',
-    'about.p1': '안녕하세요, 저는 <strong>Sherry</strong>입니다. 문제 해결을 좋아하는 UI/UX 디자이너예요.',
-    'about.p2': '화난은행 UI 디자인 인턴으로 여러 프로젝트의 인터페이스 디자인과 아이콘 제작을 담당했습니다.',
-    'about.p3': '업무 외에는 사진 📷 음악 🎵 천문 관측 🔭 여행 🧳을 즐깁니다.',
-    'about.edu.label': '학력 Education',
-    'about.edu.major': '광고학과',
-    'about.edu.double': '복수전공｜디지털 콘텐츠 & 테크놀로지 학사',
-    'about.edu.minor': '부전공｜한국어문학과',
-    'about.stat1': '완료 프로젝트',
-    'about.stat2': '인턴십 경력',
-    'projects.label': '선별 작업',
-    'projects.title': '디자인 케이스',
-    'projects.featured.badge': '졸업 프로젝트',
-    'projects.featured.title': '졸업 프로젝트 제목',
-    'projects.featured.desc': '프로젝트 핵심 내용 한 줄 설명.',
-    'projects.uiux.01.title': '금융 앱 리디자인',
-    'projects.uiux.02.title': '언디스커버드 타이베이 - 앱 리디자인',
-    'projects.uiux.03.title': 'HomeMate - 임대 및 룸메이트 매칭 앱 디자인',
-    'projects.prog.01.title': 'SaaS 대시보드 디자인',
-    'projects.graphic.01.title': 'E-커머스 비주얼 디자인',
-    'projects.adv.01.title': '전통 탄산음료 브랜드 리뉴얼 - 마케팅 제안',
-    'projects.adv.02.title': '55688 - 단순한 택시가 아닌, 일상의 든든한 조력자',
-    'projects.photo.01.title': '사진 작품',
-    'skills.label': '전문성',
-    'skills.title': '제가 하는 일',
-    'skills.uxresearch': '사용자 인터뷰, 사용성 테스트, 경쟁사 분석 — 실제 데이터를 디자인 결정으로 전환합니다.',
-    'skills.uidesign': '컴포넌트 디자인부터 완성된 디자인 시스템까지 정교한 시각 언어를 구축합니다.',
-    'skills.adcampaign.title': '광고 캠페인 전략',
-    'skills.adcampaign': '오디언스 인사이트부터 핵심 메시지, 실행까지 통합 마케팅·PR 캠페인을 기획합니다.',
-    'skills.frontend.title': '프론트엔드 개발',
-    'skills.frontend': 'JavaScript, HTML, CSS로 인터랙티브한 인터페이스와 소형 웹 앱을 제작합니다.',
-    'skills.photography.title': '사진',
-    'skills.photography': '빛, 구도, 스토리를 담아 인물과 일상의 순간을 포착합니다.',
-    'skills.curation.title': '전시 기획',
-    'skills.curation': '콘셉트 기획부터 공간 디자인, 현장 실행까지 전시를 기획하고 총괄합니다.',
-    'contact.label': '연락하기',
-    'contact.cta': '좋은 아이디어가 있나요?<br>함께 <em>디자인</em>해요.',
-    'contact.name': '이름',
-    'contact.name.ph': '이름을 입력하세요',
-    'contact.subject': '제목',
-    'contact.subject.ph': '협업 제안, 채용 문의…',
-    'contact.message': '메시지',
-    'contact.message.ph': '아이디어를 알려주세요…',
-    'contact.send': '메시지 보내기',
-    'footer.left': '© 2025 Sherry Liang. All rights reserved.',
-    'footer.right': '정성껏 디자인 · 꼼꼼하게 제작',
-  }
 };
 
 const specialHandlers = {
@@ -954,5 +867,6 @@ document.querySelectorAll('.lang-option').forEach(btn => {
 });
 
 // ── INIT ──
-const savedLang = localStorage.getItem('lang') || 'en';
+const savedLangRaw = localStorage.getItem('lang');
+const savedLang = (savedLangRaw === 'zh' || savedLangRaw === 'en') ? savedLangRaw : 'en';
 applyTranslations(savedLang);
