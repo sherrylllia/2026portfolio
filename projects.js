@@ -1,13 +1,15 @@
 // ── PROJECT DATA ──
 const projects = {
   'graduation': {
-    category: { en: 'Graduation Project', zh: '畢業專題' },
+    category: { en: 'Graduation Project · NCCU Digital Content & Technology Program, 17th Graduation Exhibition 《s:ync》', zh: '畢業專題 · 政大數位內容與科技學士學位學程第十七屆畢業展《s:ync》' },
     title: { en: 'Pathways in Bloom', zh: '阡陌．盛放' },
+    time: { en: 'May 23–24, 2026 · C-LAB, Taiwan Contemporary Culture Lab', zh: '2026 年 5 月 23–24 日 · 臺灣當代文化實驗場 C-LAB' },
     desc: { en: 'Re-imagining traditional Taiwanese window grilles through light, projection and interaction — an exhibition that lets visitors step into the alleys and watch the city\'s memory bloom.', zh: '以光影、投影與互動重新詮釋台灣傳統鐵窗花，帶觀眾走進阡陌，看見城市的記憶靜靜盛放。' },
     overview: {
       en: `
         <h2>My Role</h2>
         <p>Project Manager (finance &amp; logistics), UX researcher, and <strong>content curator of the static display wall</strong>. I planned and wrote everything shown on the wall, and I built the <strong>NFC audio technology</strong> that lets visitors tap the wall and listen to the sounds of past decades.</p>
+        <p>I was also the <strong>PR &amp; marketing team lead</strong> of the whole graduation exhibition, in charge of public relations and coordinating sponsorship outreach.</p>
 
         <h2>Concept</h2>
         <p>Iron window grilles are the most ordinary yet most resilient scenery of Taiwan's streets. With a cold body, they have long guarded warm everyday life — every window and shadow is a brushstroke of living. Through light, projection and interaction, the exhibition leads visitors into the alleys (<em>qian-mo</em>, 阡陌) to see the city's memory quietly bloom.</p>
@@ -61,6 +63,7 @@ const projects = {
       zh: `
         <h2>我的角色</h2>
         <p>專案負責人（PM，含總務）、UX 研究員，以及<strong>靜態展示牆的內容策劃</strong>。牆面上所有的展示內容由我規劃與撰寫，並負責製作<strong>NFC 技術</strong>——讓觀眾輕觸牆面，就能聽見過去年代的聲音。</p>
+        <p>同時擔任整場畢業展的<strong>公關行銷組長</strong>，負責公關工作並統籌拉贊助。</p>
 
         <h2>理念</h2>
         <p>鐵窗花，是台灣街景裡最平凡卻最堅韌的風景。它們以冷冽之身，守護溫熱的人情；一窗一影，都是生活的筆觸。我們以鐵窗花為題，透過光影、投影與互動，帶觀眾走進阡陌之中，看見城市的記憶靜靜盛放。</p>
@@ -112,7 +115,7 @@ const projects = {
         <img src="1-6.jpg" alt="現場照片">
       `,
     },
-    role: { en: 'Project Manager (Finance & Logistics), UX Researcher, Static Wall Content Curator, NFC Technology', zh: '專案管理、總務、UX 研究員、靜態展示牆內容策劃、NFC 技術' },
+    role: { en: 'Project Manager (Finance & Logistics), UX Researcher, Static Wall Content Curator, NFC Technology; PR & Marketing Team Lead of the exhibition', zh: '專案管理、總務、UX 研究員、靜態展示牆內容策劃、NFC 技術；畢業展公關行銷組長' },
     tags: ['PM','Exhibition Curation','NFC','UX Research','Figma'],
     link: 'https://nccudct17th.com/',
     images: [],
@@ -531,7 +534,7 @@ const projects = {
         <p>On-cart checkout — pay directly on the cart and skip the checkout line</p>
 
         <h2>Design Process</h2>
-        <p>My first idea was for the whole cart to be the robot, able to fetch items or lead shoppers to them. The team felt this was too costly and technically unrealistic, so we scaled it down to a cart-mounted assistant. Reaching items on high shelves remained unsolved. After discussion we added on-cart checkout, which also removed the hassle of the checkout line.</p>
+        <p>My first idea was for the whole cart to be the robot, able to fetch items or lead shoppers to them. The team felt this was too costly and technically unrealistic, so we scaled it down to a cart-mounted assistant. After discussion we added on-cart checkout, which also removed the hassle of the checkout line.</p>
         <p>Flow: sketch → professor feedback (UI improvements, voice support, self-checkout) → interface UI → voice interaction prototype with a custom Gemini Gem → scenario photos → physical mockup → poster.</p>
 
         <h2>Sketch</h2>
@@ -570,7 +573,7 @@ const projects = {
         <p>購物車上直接結帳：不用排隊結帳</p>
 
         <h2>設計過程</h2>
-        <p>我一開始的想法是整台購物車就是機器人，可以幫忙拿東西或帶人去找商品。組內討論後認為建置成本與技術都不可行，因此改為裝在購物車上的助理。「拿不到貨架上的東西」這個問題仍沒有解決；討論後我們加入購物車上直接結帳的功能，順便解決結帳的麻煩。</p>
+        <p>我一開始的想法是整台購物車就是機器人，可以幫忙拿東西或帶人去找商品。組內討論後認為建置成本與技術都不可行，因此改為裝在購物車上的助理。討論後我們加入購物車上直接結帳的功能，順便解決結帳的麻煩。</p>
         <p>流程：草圖 → 教授回饋（介面改善、語音支援、自助結帳）→ 介面 UI → 用 Gemini 自訂 Gem 做語音互動原型 → 情境照片 → 實體模型 → 海報。</p>
 
         <h2>草圖</h2>

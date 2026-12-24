@@ -6,7 +6,7 @@ const pick = o => (o && (o[currentLang] || o.en)) || '';
 
 function render() {
   document.title = pick(p.title) + ' — Sherry Liang';
-  document.getElementById('ppCategory').textContent = pick(p.category);
+  document.getElementById('ppCategory').innerHTML = pick(p.category).replace(/s:ync/g, '<span class="keep-case">s:ync</span>');
   document.getElementById('ppTitle').textContent = pick(p.title);
   document.getElementById('ppDesc').textContent = pick(p.desc);
   document.getElementById('ppTags').innerHTML = (p.tags || []).map(x => `<span class="tag">${x}</span>`).join('');

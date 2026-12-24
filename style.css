@@ -311,3 +311,17 @@ ul { list-style: none; }
 .skill-art::before, .skill-art::after { display: none; }
 .skill-ico { position: static; translate: none; width: auto; height: auto; background: none; border: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; border-radius: 0; display: block; }
 .skill-ico svg { width: 52px; height: 52px; }
+/* mobile nav: keep section links, drop the wordmark */
+@media (max-width: 900px) {
+  .nav-links { display: flex; gap: 1rem; font-size: .78rem; }
+  .nav-pill { gap: .9rem; padding: .5rem 1rem; }
+}
+@media (max-width: 640px) {
+  .nav-logo { display: none; }
+  .nav-links { gap: .8rem; font-size: .76rem; }
+}
+@media (max-width: 380px) { .nav-links { gap: .6rem; font-size: .72rem; } }
+/* keep tags clear of the corner arrow */
+.work-card .work-tags { padding-right: 3.4rem; }
+
+.keep-case { text-transform: none; }
