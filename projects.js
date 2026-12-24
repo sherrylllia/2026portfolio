@@ -45,9 +45,7 @@ const projects = {
         <p>Through digital media, the project re-translated Taiwan's grille aesthetic for a new generation — bridging the memory gap between old and new eras, and letting a fading craft bloom again in people's hearts.</p>
 
         <h2>Exhibition Video</h2>
-        <video controls preload="metadata" poster="ironwindow-poster.jpg" playsinline>
-          <source src="ironwindow.mp4" type="video/mp4">
-        </video>
+        <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/oKXkeJQo5vQ" title="Exhibition Video" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
         <p><a href="https://1drv.ms/v/c/a417d2bb2f0f9558/IQDnVTAQMUD7T7FxAc1nFnyHAelT4DTi6_vI83DJxFFf8Ts?e=ZYF5Cz" target="_blank" rel="noopener">Watch on OneDrive</a></p>
 
         <h2>Wireframe</h2>
@@ -99,9 +97,7 @@ const projects = {
         <p>透過數位媒體，把台灣鐵窗花的美學重新轉譯給新一代，銜接新舊世代之間的記憶落差，讓一項逐漸被遺忘的工藝，再次在人們心中盛放。</p>
 
         <h2>展覽影片</h2>
-        <video controls preload="metadata" poster="ironwindow-poster.jpg" playsinline>
-          <source src="ironwindow.mp4" type="video/mp4">
-        </video>
+        <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/oKXkeJQo5vQ" title="Exhibition Video" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
         <p><a href="https://1drv.ms/v/c/a417d2bb2f0f9558/IQDnVTAQMUD7T7FxAc1nFnyHAelT4DTi6_vI83DJxFFf8Ts?e=ZYF5Cz" target="_blank" rel="noopener">在 OneDrive 觀看</a></p>
 
         <h2>線框圖</h2>
@@ -540,9 +536,7 @@ const projects = {
         <img src="cartie-4.jpg" alt="Scenario photos">
 
         <h2>Scenario Video</h2>
-        <video controls preload="metadata" poster="cartie-scenario-poster.jpg" playsinline>
-          <source src="cartie-scenario-web.mp4" type="video/mp4">
-        </video>
+        <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/pMyYj4O8lR0" title="Cartie Scenario Video" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
         <p>An AI-generated video simulating a shopping scenario with Cartie, made by a teammate.</p>
 
 
@@ -579,9 +573,7 @@ const projects = {
         <img src="cartie-4.jpg" alt="Scenario photos">
 
         <h2>情境影片</h2>
-        <video controls preload="metadata" poster="cartie-scenario-poster.jpg" playsinline>
-          <source src="cartie-scenario-web.mp4" type="video/mp4">
-        </video>
+        <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/pMyYj4O8lR0" title="Cartie Scenario Video" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
         <p>由組員以 AI 生成的 Cartie 購物情境模擬影片。</p>
 
 
@@ -903,7 +895,7 @@ const projects = {
         <p><strong>Sleep detection (heart-rate sensor)</strong> — the system counts heartbeats over 6 seconds; a clear drop (for example fewer than 10 beats in 6 seconds) is treated as falling asleep and the light is turned fully off.</p>
         <p><strong>Clap control (microphone)</strong> — the analog microphone input recognizes clapping to switch the light on or off.</p>
         <p><strong>Smooth dimming</strong> — all brightness changes fade gradually to avoid sudden bright or dark transitions.</p>
-        <video controls preload="metadata" poster="dreampulse-demo-poster.jpg" playsinline style="max-width:340px;margin:1.5rem auto;"><source src="dreampulse-demo-en-web.mp4" type="video/mp4"></video>
+        <div class="video-embed" style="width:340px;max-width:100%;height:604px;padding-bottom:0;margin:1.5rem auto;"><iframe src="https://www.youtube-nocookie.com/embed/78IpBvwRaRQ" title="Dream Pulse Demo" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
         <h2>App Interface</h2>
         <p>I also built an App Inventor interface with a light control button and Bluetooth connect and disconnect buttons. Its block logic enables the light button after a successful connection, sends a signal (O or X) when the button is pressed or a clap is received, and disables the button when the connection drops. Linking the app with the Arduino was not completed within the project time.</p>
@@ -935,7 +927,7 @@ const projects = {
         <p><strong>心率判讀入睡（心率感測器）</strong>：持續統計 6 秒內的心跳次數，若顯著下降（例如 6 秒內少於 10 下）即視為入睡，自動完全關閉燈光。</p>
         <p><strong>聲控燈光（拍手偵測）</strong>：用麥克風類比輸入辨識拍手聲的跳動特徵，以拍手開關燈光。</p>
         <p><strong>平滑調光</strong>：所有亮度變化都以平滑方式過渡，避免突然變亮或變暗造成不適。</p>
-        <video controls preload="metadata" poster="dreampulse-demo-poster.jpg" playsinline style="max-width:340px;margin:1.5rem auto;"><source src="dreampulse-demo-zh-web.mp4" type="video/mp4"></video>
+        <div class="video-embed" style="width:340px;max-width:100%;height:604px;padding-bottom:0;margin:1.5rem auto;"><iframe src="https://www.youtube-nocookie.com/embed/78IpBvwRaRQ" title="Dream Pulse Demo" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
         <h2>App 介面</h2>
         <p>我另外用 App Inventor 做了控制介面，包含燈光控制按鈕、藍牙連線與斷開連線按鈕。程式邏輯：連線成功後啟用燈光按鈕；按下按鈕或收到拍手聲時傳送訊號（O 或 X）；連線中斷時停用按鈕。App 與 Arduino 的串接在專案時間內未能完成。</p>
