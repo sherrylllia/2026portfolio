@@ -1,4 +1,4 @@
-const ORDER = ['graduation','uiux-01','proto-01','uiux-04','uiux-02','uiux-05','uiux-03','research-01','exhibit-01'];
+const ORDER = ['research-01','uiux-01','proto-01','uiux-04','uiux-02','uiux-05','uiux-03','graduation','exhibit-01'];
 const params = new URLSearchParams(location.search);
 const pid = projects[params.get('id')] ? params.get('id') : ORDER[0];
 const p = projects[pid];

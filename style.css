@@ -276,3 +276,38 @@ ul { list-style: none; }
 .hm-card p { font-size: .9rem; line-height: 1.6; margin: 0 0 .4rem; }
 .hm-card .hm-need { color: #00916E; font-weight: 600; margin-top: .6rem; }
 @media (max-width: 720px) { .hm-grid { grid-template-columns: 1fr; } }
+
+/* SIG results */
+.sig-stats { display: flex; gap: 1rem; margin: 1rem 0; flex-wrap: wrap; }
+.sig-stat { flex: 1 1 200px; background: #DCEBFF; border-radius: 18px; padding: 1.2rem 1.4rem; display: flex; align-items: center; gap: 1.1rem; }
+.sig-stat b { font-size: 3rem; line-height: 1; color: var(--blue, #0A35DE); font-weight: 700; letter-spacing: -.02em; }
+.sig-stat span { font-size: .9rem; color: #171717; line-height: 1.45; }
+.sig-tables { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1.2rem; align-items: start; overflow-x: auto; }
+.sig-t { border-collapse: collapse; width: 100%; font-size: .86rem; background: #fff; border: 1px solid var(--line, #e3e8f5); border-radius: 14px; overflow: hidden; }
+.sig-t caption { text-align: left; font-size: .82rem; color: var(--gray, #595A5E); padding: 0 0 .4rem; caption-side: top; }
+.sig-t th, .sig-t td { padding: .5rem .6rem; text-align: center; border-bottom: 1px solid rgba(10,53,222,.08); }
+.sig-t th { background: #F9FAFE; font-weight: 600; color: var(--blue, #0A35DE); }
+.sig-t td:first-child { text-align: left; }
+.sig-sum td { font-weight: 700; background: #F4F8FF; }
+@media (max-width: 720px) { .sig-tables { grid-template-columns: 1fr; } }
+
+/* life in mind */
+.lim-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0 1.4rem; }
+.lim-grid figure { margin: 0; }
+.prose .lim-grid video { width: 100%; border-radius: 14px; background: #000; margin: 0; display: block; }
+.lim-grid figcaption { font-size: .86rem; color: var(--gray, #595A5E); padding: .5rem .2rem 0; }
+.lim-photo { text-align: center; margin: 1rem 0 .3rem; }
+.prose .lim-photo img { width: auto; max-width: 300px; max-height: 520px; margin: 0 auto; }
+@media (max-width: 720px) { .lim-grid { grid-template-columns: 1fr; } }
+.prose .lim-photo video { width: auto; max-width: 300px; max-height: 520px; margin: 0 auto; border-radius: 14px; display: block; background:#000; }
+.prose .lim-grid iframe { width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 14px; background: #000; display: block; }
+.prose .lim-photo iframe { width: 300px; max-width: 100%; aspect-ratio: 9/16; border: 0; border-radius: 14px; background: #000; display: block; margin: 0 auto; }
+
+.skill-ico { position: absolute; z-index: 2; left: 50%; top: 50%; translate: -50% -50%; width: 78px; height: 78px; border-radius: 22px; display: grid; place-items: center; color: var(--blue, #0A35DE); background: rgba(255,255,255,.62); border: 1px solid rgba(255,255,255,.9); box-shadow: 0 10px 28px rgba(10,53,222,.12), inset 0 0 18px rgba(255,255,255,.8); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); transition: transform .35s; }
+.skill-ico svg { width: 42px; height: 42px; }
+.skill-card:hover .skill-ico { transform: scale(1.06); }
+/* skills: icon only, no background */
+.skill-art { background: none; aspect-ratio: auto; height: 84px; margin-bottom: .6rem; overflow: visible; display: flex; align-items: center; padding-left: .6rem; }
+.skill-art::before, .skill-art::after { display: none; }
+.skill-ico { position: static; translate: none; width: auto; height: auto; background: none; border: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; border-radius: 0; display: block; }
+.skill-ico svg { width: 52px; height: 52px; }

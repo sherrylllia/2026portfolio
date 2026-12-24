@@ -6,16 +6,20 @@ const observeAll = () => document.querySelectorAll('.reveal:not(.visible)').forE
 
 // ── work section (rendered from projects.js) ──
 const GROUPS = [
-  { key: 'projects.cat.uiux', ids: ['uiux-01', 'proto-01', 'uiux-04', 'uiux-02', 'uiux-05', 'uiux-03'] },
   { key: 'projects.cat.research', ids: ['research-01'] },
-  { key: 'projects.cat.exhibit', ids: ['exhibit-01'] },
+  { key: 'projects.cat.uiux', ids: ['uiux-01', 'proto-01', 'uiux-04', 'uiux-02', 'uiux-05', 'uiux-03'] },
+  { key: 'projects.cat.exhibit', ids: ['graduation', 'exhibit-01'] },
 ];
 const COVERS = {
   'graduation': { en: 'cover-graduation-en.jpg', zh: 'cover-graduation-zh.jpg', own: true },
-  'uiux-01': 'hn-queue.jpg',
-  'proto-01': 'dreampulse-demo-poster.jpg',
   'uiux-04': { en: 'cover-cartie.jpg', zh: 'cover-cartie.jpg', own: true },
   'uiux-02': { en: 'cover-taipei.jpg', zh: 'cover-taipei.jpg', own: true },
+  'uiux-01': { en: 'cover-hn.jpg', zh: 'cover-hn.jpg', own: true },
+  'proto-01': { en: 'cover-dreampulse.jpg', zh: 'cover-dreampulse.jpg', own: true },
+  'uiux-05': { en: 'cover-culturecoin.jpg', zh: 'cover-culturecoin.jpg', own: true },
+  'uiux-03': { en: 'cover-homemate.jpg', zh: 'cover-homemate.jpg', own: true },
+  'research-01': { en: 'cover-sig.jpg', zh: 'cover-sig.jpg', own: true },
+  'exhibit-01': { en: 'cover-lifeinmind.jpg', zh: 'cover-lifeinmind.jpg', own: true },
 };
 
 function card(id, n, featured) {
@@ -40,7 +44,7 @@ function card(id, n, featured) {
 }
 
 function renderWork() {
-  let html = `<div class="work-grid single">${card('graduation', '00', true)}</div>`;
+  let html = '';
   GROUPS.forEach(g => {
     html += `<h3 class="group-label reveal">${t(g.key)}</h3><div class="work-grid">` +
       g.ids.map((id, i) => card(id, String(i + 1).padStart(2, '0'), false)).join('') + `</div>`;

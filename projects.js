@@ -378,7 +378,7 @@ const projects = {
     overview: {
       en: `
         <h2>Project Context</h2>
-        <p>This was a <strong>design hackathon</strong> (&ldquo;design-a-thon&rdquo;) run in Prof. 古建華&rsquo;s Human-Computer Interface course (academic year 112, semester 2) as an in-class activity: the whole concept, from research to a clickable prototype, had to be finished in <strong>two days</strong>. There was no fixed division of labor. The team discussed everything together and worked on it side by side, so research, ideation, flows and UI were shaped collectively.</p>
+        <p>This was a <strong>design hackathon</strong> (&ldquo;design-a-thon&rdquo;) run in Prof. 古健樺&rsquo;s Human-Computer Interface course (academic year 112, semester 2) as an in-class activity: the whole concept, from research to a clickable prototype, had to be finished in <strong>two days</strong>. There was no fixed division of labor. The team discussed everything together and worked on it side by side, so research, ideation, flows and UI were shaped collectively.</p>
 
         <h2>Background</h2>
         <p>&ldquo;Your ideal home and best roommate, all in one place.&rdquo; For many young renters, sharing a flat is the balance between rent and quality of life. Yet finding a home and finding a roommate happen on separate platforms. We designed a service app that handles both in one connected experience.</p>
@@ -441,7 +441,7 @@ const projects = {
       `,
       zh: `
         <h2>專案脈絡</h2>
-        <p>這是古建華老師「人機介面」課程（112-2 學期）舉辦的課堂<strong>設計松（設計黑客松，Design Hackathon）</strong>活動：從研究到可點擊的原型，必須在<strong>兩天</strong>內完成。團隊沒有明確的分工，所有人一邊討論、一邊動手，研究、發想、流程與介面都是共同打磨出來的。</p>
+        <p>這是古健樺老師「人機介面」課程（112-2 學期）舉辦的課堂<strong>設計松（設計黑客松，Design Hackathon）</strong>活動：從研究到可點擊的原型，必須在<strong>兩天</strong>內完成。團隊沒有明確的分工，所有人一邊討論、一邊動手，研究、發想、流程與介面都是共同打磨出來的。</p>
 
         <h2>專案背景</h2>
         <p>「你的理想家與最佳室友，一站搞定！」我們發現對年輕人來說，「合租」是租金與生活品質的平衡，但找房子與找室友卻分散在不同平台。所以我們嘗試設計一款服務 App，把兩件事放進同一個連貫的體驗裡。</p>
@@ -612,10 +612,18 @@ const projects = {
     overview: {
       en: `
         <h2>Role</h2>
-        <p>Questionnaire design, payment flow and merchant-map filter redesign, final presentation (group project)</p>
+        <p>Questionnaire design, payment flow and merchant-map filter redesign, final presentation (group project, Group 2)</p>
 
         <h2>Background</h2>
-        <p>I often use Culture Coin to buy tickets and found the payment flow frustrating. After running a questionnaire and interviews, we found the problem was bigger than payment: the app's information architecture made it hard to discover interested shops that accept Culture Coin, since the map could only show nearby stores.</p>
+        <p>Culture Coin is a government-issued credit for 16&ndash;22 year-olds: 1,200 points (1 point = NT$1) valid for one year, spent on arts and culture. The companion app is where users claim the credit, pay at partner shops, look up where it can be used and browse cultural events.</p>
+        <p>I often use Culture Coin to buy tickets and found the payment flow frustrating. After a questionnaire and interviews, we found the problem was bigger than payment: the app&rsquo;s information architecture made it hard to find shops that accept Culture Coin and events worth going to.</p>
+
+        <h2>Pain Points &amp; Needs</h2>
+        <ul>
+          <li><strong>Paying at the counter is slow and awkward.</strong> The payment barcode sits in the last tab, &ldquo;My Account&rdquo;, so unfamiliar users fumble for it at checkout. Our early research showed in-store payment is far more common than online. <em>Need: barcode on the home page, a simpler payment flow.</em></li>
+          <li><strong>Not knowing where Culture Coin can be used.</strong> The map is hard to search, its icons are hard to tell apart and shop names are not shown. <em>Need: stronger search, clearer icons, shop names on the map.</em></li>
+          <li><strong>Event information is hard to find.</strong> Listings are scattered, and the app&rsquo;s own listing is hard to search with illogical push notifications. <em>Need: location-based recommendations and better search.</em></li>
+        </ul>
 
         <h2>What I Did</h2>
         <p>Designed the questionnaire.</p>
@@ -623,15 +631,39 @@ const projects = {
         <p>Redesigned the information architecture of the filter for the Culture Coin merchant map.</p>
         <p>Prepared the slides and presented the project.</p>
 
-        <h2>Outcome</h2>
-        <p>Survey responses suggested that adding the filter noticeably improved user satisfaction. It taught me that the problem I first assumed was only a small part of the real one.</p>
+        <h2>Usability Test &amp; Fixes</h2>
+        <p>We tested three tasks on the redesigned prototype: pay a shop by scanning its QR code, find a shop that accepts Culture Coin on the map, and find and save an event.</p>
+        <ul>
+          <li><strong>Payment</strong> was easy to understand. For security the barcode is now blurred and unlocks with a password or face recognition.</li>
+          <li><strong>Map</strong>: testers found the category icons and shop names helpful, and the Google Maps link practical. We added an always-visible search bar with filters, and moved and enlarged the &ldquo;my location&rdquo; button.</li>
+          <li><strong>Events</strong>: testers found the list cluttered and the colour tags unclear. We removed the colour tags and added sorting by distance, newest, popularity and cost.</li>
+        </ul>
+        <img src="cc-fix-pay.jpg" alt="Payment barcode before and after: blurred with a prompt">
+        <img src="cc-fix-map.jpg" alt="Map before and after: search bar always visible, my-location button moved">
+        <img src="cc-fix-act.jpg" alt="Event list before and after: sorting options">
+
+        <h2>Before &amp; After</h2>
+        <img src="cc-recap-1.jpg" alt="Before and after: payment moved to the home page">
+        <img src="cc-recap-2.jpg" alt="Before and after: map with shop names and category icons">
+        <img src="cc-recap-3.jpg" alt="Before and after: merged event tabs with sorting and filters">
+
+        <h2>Takeaway</h2>
+        <p>Most users treat the app as a payment tool, so putting payment first was the biggest change. The project taught me that the problem I first assumed was only a small part of the real one.</p>
       `,
       zh: `
         <h2>Role</h2>
-        <p>問卷設計、付款流程與商家地圖 filter 重新設計、簡報與 present（小組作業）</p>
+        <p>問卷設計、付款流程與商家地圖 filter 重新設計、簡報與 present（小組作業，第 2 組）</p>
 
         <h2>專案背景</h2>
-        <p>我自己常用文化幣買票，覺得付款流程不好用。進行問卷與訪談後發現，問題不只是付款：APP 的資訊架構也不好，地圖只能查附近店家，很難找到有興趣又能使用文化幣的店家。</p>
+        <p>文化幣是政府發給 16 到 22 歲青少年的藝文消費點數：每人 1,200 點（1 點 = 新台幣 1 元），使用期限一年。配套的文化幣 APP 可以領取點數、向合作商家付款、查詢可使用的商家，並瀏覽藝文活動。</p>
+        <p>我自己常用文化幣買票，覺得付款流程不好用。進行問卷與訪談後發現，問題不只是付款：APP 的資訊架構也讓人很難找到能用文化幣的店家與值得去的活動。</p>
+
+        <h2>痛點與需求</h2>
+        <ul>
+          <li><strong>臨櫃結帳卡很久很尷尬。</strong>付款條碼放在最後一個頁籤「我的帳戶」，不熟悉的使用者結帳時會手忙腳亂；前期研究也發現臨櫃結帳比例遠高於線上。<em>需求：付款條碼放首頁、簡化付款流程。</em></li>
+          <li><strong>不知道文化幣可以用在哪。</strong>地圖不方便查找、icon 不易識別，也沒有顯示商店名稱。<em>需求：加強搜尋、調整 icon、標註店名。</em></li>
+          <li><strong>查找藝文活動資訊苦無門。</strong>活動資訊散落各地，APP 雖有統整，但查找不便、推播內容也沒有邏輯。<em>需求：依所在地點推播活動，並加強搜尋。</em></li>
+        </ul>
 
         <h2>我的工作</h2>
         <p>設計問卷。</p>
@@ -639,8 +671,24 @@ const projects = {
         <p>重新設計文化幣適用商家地圖的 filter 資訊架構。</p>
         <p>製作簡報並負責 present。</p>
 
-        <h2>成果</h2>
-        <p>問卷回覆顯示，加上 filter 功能後使用者滿意度提升不少。這個專案讓我體會到，自己原本以為的問題，其實只是整體問題的一小部分。</p>
+        <h2>易用性測試與修正</h2>
+        <p>我們用修改後的原型測試三個任務：掃店家 QR code 付款、在地圖上查找可用文化幣的商家、查找並收藏活動。</p>
+        <ul>
+          <li><strong>付款</strong>：流程容易理解。基於安全考量，付款條碼改為模糊呈現，需驗證（密碼或臉部辨識）後才能使用。</li>
+          <li><strong>地圖</strong>：測試者覺得分類圖標與店名很方便，可連到 Google Map 也很實用。我們讓搜尋欄常駐畫面上方並加入篩選，同時把「我的位置」圖標移到下方並放大。</li>
+          <li><strong>活動</strong>：測試者覺得圖示過多、資訊雜亂，顏色標籤定義也不明確。我們移除顏色標籤，並加入依距離、最新、熱門、費用排序的功能。</li>
+        </ul>
+        <img src="cc-fix-pay.jpg" alt="付款條碼修改前後：模糊並加上提示">
+        <img src="cc-fix-map.jpg" alt="地圖修改前後：搜尋欄常駐、我的位置圖標移到下方">
+        <img src="cc-fix-act.jpg" alt="活動列表修改前後：加入排序功能">
+
+        <h2>前後對照</h2>
+        <img src="cc-recap-1.jpg" alt="前後對照：付款功能移到首頁">
+        <img src="cc-recap-2.jpg" alt="前後對照：地圖加上店名與分類圖示">
+        <img src="cc-recap-3.jpg" alt="前後對照：整合活動頁籤並加入排序與篩選">
+
+        <h2>心得</h2>
+        <p>多數人把 APP 視作付款工具，所以把付款放到最前面是最大的改動。這個專案讓我體會到，自己原本以為的問題，其實只是整體問題的一小部分。</p>
       `,
     },
     role: { en: 'Survey Design, Information Architecture, Presenter', zh: '問卷設計、資訊架構、簡報與 present' },
@@ -652,6 +700,7 @@ const projects = {
   'research-01': {
     category: { en: 'HCI Research', zh: 'HCI 研究' },
     title: { en: 'Spatial Intent Grounding — Sketch + Speech for Clarifying Spatial Intent', zh: 'Spatial Intent Grounding — 草圖加語音釐清空間意圖' },
+    time: { en: 'Course project, June 2026', zh: '課堂專題，2026 年 6 月' },
     desc: {
       en: 'An interaction concept that combines sketching and speech to clarify vague spatial instructions given to AI, studied through a Wizard-of-Oz user study.',
       zh: '結合草圖與語音，釐清使用者對 AI 模糊空間指令的互動概念，並以 Wizard-of-Oz 方式進行使用者研究。',
@@ -659,39 +708,175 @@ const projects = {
     overview: {
       en: `
         <h2>Role</h2>
-        <p>Independent project: problem framing, prototype redrawing, user study design, interview analysis and paper writing</p>
+        <p>Independent project: problem framing, prototype redrawing, user study design, interview analysis and paper writing (ACM format). The paper is a course deliverable, not a published work.</p>
+        <p><a href="https://drive.google.com/file/d/1bSA-pkcyQffBk5OyZYNYKYLqy1b0DiBl/view?usp=drive_link" target="_blank" rel="noopener">Read the paper (PDF)</a></p>
 
         <h2>Problem</h2>
-        <p>While using AI myself, I noticed that an instruction like "a little to the left" cannot be understood. This gap between what people mean spatially and what AI can interpret became the starting point.</p>
+        <p>While using AI myself, I noticed that an instruction like &ldquo;a little to the left&rdquo; or &ldquo;put it somewhere around here&rdquo; cannot be understood. People gesture and approximate instead of giving coordinates, and today&rsquo;s LLM interfaces treat these vague expressions as precise instructions, which leads to wrong placements, repeated corrections and frustration.</p>
+        <p>The problem comes from two sides at once: <strong>users</strong> approximate rather than specify exact locations, and <strong>models</strong> often misread positional language even when the instruction seems clear. Most existing work tackles only one side. No current method handles the case where vague intent and unreliable spatial reasoning meet in the same workflow.</p>
 
-        <h2>Concept</h2>
-        <p><strong>Spatial Anchoring</strong></p>
-        <p><strong>Intent Probing</strong></p>
-        <p><strong>Progressive Refinement</strong></p>
-        <p>Users sketch and speak together, and the system narrows down what they mean step by step.</p>
+        <h2>Related Work</h2>
+        <ul>
+          <li><strong>Sketch &amp; gesture input</strong> (SketchGPT, SketchFlex): sketches drive generation, but the intent is not verified before committing.</li>
+          <li><strong>Spatial reasoning in models</strong> (Visual Sketchpad, InstructPix2Pix): they assume the instruction is already well formed.</li>
+          <li><strong>Prompt-based refinement</strong> (PromptPaint, GenTune, Promptify): reactive, you generate first and fix afterwards.</li>
+        </ul>
+        <p>My approach is the opposite: the sketch is an <em>anchor</em> that is confirmed with the user first, and previews surface the system&rsquo;s interpretation before full generation, so corrections happen early and cheaply.</p>
+
+        <h2>Concept: Sketch to Anchor, Voice to Specify, Preview to Confirm</h2>
+        <p>A sketch-and-speech interface for tablet and desktop image editing. Sketch handles the &ldquo;where&rdquo;, voice handles the &ldquo;what&rdquo;, so each channel does what it is best at.</p>
+        <img src="sig-fig1.jpg" alt="Interaction flow: sketch, voice, preview, confirm, with a refinement loop">
+        <p class="proto-cap">Interaction flow. If none of the previews match, the user re-sketches and re-specifies.</p>
+
+        <h3 class="dsn-h3">1 · Spatial anchoring via sketch</h3>
+        <p>The user switches to draw mode and circles the relevant area. It is not a precise selection, more like pointing at something. The sketch is a semi-transparent overlay so the image stays visible, which removes the need to describe a location in words.</p>
+        <img src="sig-fig2.jpg" alt="A participant sketches a region on the canvas">
+        <p class="proto-cap">A participant circles the lamp post on the canvas (Task 2).</p>
+
+        <h3 class="dsn-h3">2 · Voice input and intent specification</h3>
+        <p>Because the sketch already covers location, the voice only needs to cover the action: &ldquo;remove this&rdquo; instead of &ldquo;remove the large decorative lamp post in the center&rdquo;. The recognized speech is shown in a text field so the user can fix transcription errors before submitting.</p>
+        <img src="sig-fig3.jpg" alt="A participant gives a voice command after circling the lamp post">
+        <p class="proto-cap">The participant says &ldquo;Move this light&rdquo; after circling the lamp post.</p>
+
+        <h3 class="dsn-h3">3 · Visual preview and intent confirmation</h3>
+        <p>Instead of generating immediately, the system shows three low-fidelity previews, each a different interpretation of the sketch-and-speech input. This catches misunderstandings, such as grabbing the wrong object, before any heavy computation.</p>
+        <img src="sig-fig4.jpg" alt="Three preview options with a Choose button">
+        <p class="proto-cap">Three previews to choose from before full generation.</p>
+
+        <h3 class="dsn-h3">4 · Progressive refinement</h3>
+        <p>After confirming, the system generates the result. If it still needs adjustment, the user goes through the same loop again, gradually closing in on what they want without rewriting text prompts.</p>
 
         <h2>Method</h2>
-        <p>I did not have the means to integrate a real AI model, so I redrew interface pages as a prototype and ran a Wizard-of-Oz user study. I analyzed pilot interviews, used the NASA-TLX scale after discussing how to apply it with my advisor, and wrote a short paper in ACM format. This is an interaction concept tested with a prototype, not a built AI system.</p>
+        <p>I did not have the means to integrate a real AI model, so I redrew the interface pages as a prototype and ran a <strong>Wizard-of-Oz pilot study</strong>, where I simulated the system&rsquo;s responses by hand in real time.</p>
+        <ul>
+          <li><strong>Participants:</strong> 3 university students (all female; ages 22, 22 and 23) with experience using digital creative tools.</li>
+          <li><strong>Tasks:</strong> add a manhole cover to an indicated area, and move a lamp post to a different location.</li>
+          <li><strong>Measures:</strong> NASA-TLX (cognitive load, 0&ndash;100, lower is better), SUS (usability, 0&ndash;100, 68 or above is above average), and a semi-structured interview of 8 questions across 3 themes. I chose how to apply the scales after discussing them with my advisor.</li>
+          <li><strong>Comparison:</strong> participants watched a GenTune demo for a rough, anticipated comparison; they did not operate it.</li>
+        </ul>
+
+        <h2>Results</h2>
+        <div class="sig-stats">
+          <div class="sig-stat"><b>28.3</b><span>NASA-TLX mean<br>low task load</span></div>
+          <div class="sig-stat"><b>77.5</b><span>SUS mean<br>above average (68)</span></div>
+        </div>
+        <div class="sig-tables">
+          <table class="sig-t"><caption>NASA-TLX per participant (lower is better)</caption>
+            <tr><th></th><th>P1</th><th>P2</th><th>P3</th><th>Mean</th></tr>
+            <tr><td>Mental demand</td><td>30.0</td><td>10.0</td><td>70.0</td><td>36.7</td></tr>
+            <tr><td>Physical demand</td><td>50.0</td><td>10.0</td><td>30.0</td><td>30.0</td></tr>
+            <tr><td>Temporal demand</td><td>0.0</td><td>10.0</td><td>60.0</td><td>23.3</td></tr>
+            <tr><td>Performance</td><td>0.0</td><td>10.0</td><td>60.0</td><td>23.3</td></tr>
+            <tr><td>Effort</td><td>20.0</td><td>60.0</td><td>30.0</td><td>36.7</td></tr>
+            <tr><td>Frustration</td><td>0.0</td><td>10.0</td><td>50.0</td><td>20.0</td></tr>
+            <tr class="sig-sum"><td>Overall</td><td>16.7</td><td>18.3</td><td>50.0</td><td>28.3</td></tr>
+          </table>
+          <table class="sig-t"><caption>SUS per participant (higher is better)</caption>
+            <tr><th></th><th>P1</th><th>P2</th><th>P3</th><th>Mean</th></tr>
+            <tr class="sig-sum"><td>SUS score</td><td>87.5</td><td>80.0</td><td>65.0</td><td>77.5</td></tr>
+            <tr><td>Grade</td><td>Excellent</td><td>Good</td><td>Poor</td><td>Good</td></tr>
+          </table>
+        </div>
+        <p class="proto-cap">With n = 3 the numbers are directional, not statistically conclusive.</p>
+
+        <h2>Key Findings</h2>
+        <ul>
+          <li><strong>Sketch + voice felt natural.</strong> All three found circling a region and saying their intent intuitive. Typing makes people over-think their wording, while voice lets them say what they mean.</li>
+          <li><strong>Previews worked like a rough draft.</strong> Low cost and quick to check, and especially useful for local edits such as moving a specific object. Three previews felt right; more would create too many choices.</li>
+          <li><strong>More control than editing a text prompt.</strong> After the GenTune demo, participants felt that editing a long prompt would be fragile, since changing one word may affect other parts of the image. They also noted GenTune is stronger when you already know exactly what to change, and suggested combining both approaches.</li>
+          <li><strong>Interface suggestions:</strong> show a transcript of the voice input before submission, add hover-to-zoom on previews, and use clearer labels such as &ldquo;Generate again&rdquo; instead of &ldquo;Regenerate&rdquo;.</li>
+        </ul>
+
+        <h2>Limitations &amp; Future Work</h2>
+        <p>The sample was small (n = 3) and all participants were acquaintances of mine, so the results may be more positive than with a wider group. The system was simulated, so claims about saving computation are design intent, not measured performance, and the GenTune comparison was based on a demo only. Next steps are a full implementation with a real LLM backend, a larger controlled study with objective accuracy metrics, and a hybrid that combines sketch and voice anchoring with prompt-label editing, as participants themselves suggested.</p>
       `,
       zh: `
-        <h2>Role</h2>
-        <p>獨立完成：問題發想、重繪頁面原型、使用者研究設計、訪談分析、論文撰寫</p>
+        <h2>我的角色</h2>
+        <p>獨立完成：問題發想、重繪頁面原型、使用者研究設計、訪談分析，以及 ACM 格式的論文撰寫。論文是課程的期末產出，並非正式發表的作品。</p>
+        <p><a href="https://drive.google.com/file/d/1bSA-pkcyQffBk5OyZYNYKYLqy1b0DiBl/view?usp=drive_link" target="_blank" rel="noopener">閱讀論文（PDF）</a></p>
 
         <h2>問題意識</h2>
-        <p>我在使用 AI 時發現，「往左一點點」這類空間指令無法被理解。人想表達的空間意圖和 AI 能理解的內容之間存在落差，這就是這個專案的起點。</p>
+        <p>我在使用 AI 時發現，「往左一點點」、「放在這附近」這類空間指令無法被理解。人習慣用手勢與大概的位置來表達，而現有的 LLM 介面卻把這些模糊的說法當成精確指令，結果就是放錯位置、反覆修正、令人挫折。</p>
+        <p>問題同時來自兩端：<strong>使用者</strong>習慣用近似的方式表達，而不是給出精確位置；<strong>模型</strong>即使指令看似清楚，也常常誤解位置語言。多數既有研究只處理其中一端，沒有方法處理「模糊的意圖」與「不可靠的空間推理」同時出現的情況。</p>
 
-        <h2>概念</h2>
-        <p><strong>Spatial Anchoring</strong></p>
-        <p><strong>Intent Probing</strong></p>
-        <p><strong>Progressive Refinement</strong></p>
-        <p>使用者同時用草圖與語音表達，系統再逐步釐清他想表達的意思。</p>
+        <h2>相關研究</h2>
+        <ul>
+          <li><strong>草圖與手勢輸入</strong>（SketchGPT、SketchFlex）：草圖用來驅動生成，但在送出前不會確認使用者的意圖。</li>
+          <li><strong>模型的空間推理</strong>（Visual Sketchpad、InstructPix2Pix）：預設使用者的指令已經清楚完整。</li>
+          <li><strong>提示詞修正</strong>（PromptPaint、GenTune、Promptify）：屬於被動式，先生成、再修正。</li>
+        </ul>
+        <p>我的做法相反：把草圖當成先與使用者確認的「錨點」，並在完整生成之前先用預覽呈現系統的理解，讓修正發生在更早、成本更低的時候。</p>
+
+        <h2>概念：草圖定位、語音說明、預覽確認</h2>
+        <p>這是一個適用於平板與桌面圖片編輯的草圖加語音介面。草圖負責「哪裡」，語音負責「做什麼」，讓每個管道做它最擅長的事。</p>
+        <img src="sig-fig1.jpg" alt="互動流程：草圖、語音、預覽、確認，以及修正迴圈">
+        <p class="proto-cap">互動流程。若沒有符合的預覽，使用者可以重新畫草圖、重新說明。</p>
+
+        <h3 class="dsn-h3">1 · 以草圖做空間錨定</h3>
+        <p>使用者切換到繪圖模式，圈出想處理的範圍。這不是精準的選取，更像是用手指向某個東西。草圖以半透明圖層呈現，底下的圖片依然可見，省去了用文字描述位置的麻煩。</p>
+        <img src="sig-fig2.jpg" alt="參與者在畫布上圈出區域">
+        <p class="proto-cap">參與者圈出路燈（任務 2）。</p>
+
+        <h3 class="dsn-h3">2 · 語音輸入與意圖說明</h3>
+        <p>位置已經由草圖處理，語音只需說明動作，例如說「移除這個」，而不是「移除畫面中央那根很大的裝飾路燈」。辨識出的文字會顯示在輸入框，讓使用者在送出前檢查並修正。</p>
+        <img src="sig-fig3.jpg" alt="參與者圈出路燈後下達語音指令">
+        <p class="proto-cap">參與者圈出路燈後說「Move this light」。</p>
+
+        <h3 class="dsn-h3">3 · 視覺預覽與意圖確認</h3>
+        <p>系統不會立刻生成，而是先給出三個低擬真的預覽，各自代表對草圖與語音的一種解讀。這樣能在耗費大量運算之前，先攔下誤解，例如選錯物件。</p>
+        <img src="sig-fig4.jpg" alt="三個預覽選項與選擇按鈕">
+        <p class="proto-cap">完整生成之前，先從三個預覽中選擇。</p>
+
+        <h3 class="dsn-h3">4 · 漸進式修正</h3>
+        <p>確認預覽後，系統才進行完整生成。若結果還需要調整，使用者可以再走一次同樣的流程，逐步接近想要的結果，不必反覆改寫文字提示詞。</p>
 
         <h2>研究方法</h2>
-        <p>因為沒有能力串接真正的 AI，我重繪介面頁面做成原型，以 Wizard-of-Oz 方式進行使用者研究，分析前導訪談，並在與老師討論量表用法後使用 NASA 量表，最後以 ACM 格式撰寫短篇論文。這是以原型驗證的互動概念，並非實際串接 AI 的完整系統。</p>
+        <p>因為沒有能力串接真正的 AI，我重繪介面頁面做成原型，並進行 <strong>Wizard-of-Oz 前導研究</strong>，由我即時手動模擬系統的回應。</p>
+        <ul>
+          <li><strong>受試者：</strong>3 位大學生（皆為女性，年齡 22、22、23 歲），有使用數位創作工具的經驗。</li>
+          <li><strong>任務：</strong>在指定位置加上一個孔蓋，以及把路燈移到另一個位置。</li>
+          <li><strong>量測：</strong>NASA-TLX（認知負荷，0–100，越低越好）、SUS（可用性，0–100，68 分以上為高於平均），以及三個主題、共八題的半結構式訪談。量表的使用方式是與老師討論後決定的。</li>
+          <li><strong>比較：</strong>受試者觀看 GenTune 的示範影片，作為預期中的比較，並非實際操作。</li>
+        </ul>
+
+        <h2>研究結果</h2>
+        <div class="sig-stats">
+          <div class="sig-stat"><b>28.3</b><span>NASA-TLX 平均<br>任務負荷低</span></div>
+          <div class="sig-stat"><b>77.5</b><span>SUS 平均<br>高於平均（68）</span></div>
+        </div>
+        <div class="sig-tables">
+          <table class="sig-t"><caption>NASA-TLX 各受試者分數（越低越好）</caption>
+            <tr><th></th><th>P1</th><th>P2</th><th>P3</th><th>平均</th></tr>
+            <tr><td>心智需求</td><td>30.0</td><td>10.0</td><td>70.0</td><td>36.7</td></tr>
+            <tr><td>體能需求</td><td>50.0</td><td>10.0</td><td>30.0</td><td>30.0</td></tr>
+            <tr><td>時間壓力</td><td>0.0</td><td>10.0</td><td>60.0</td><td>23.3</td></tr>
+            <tr><td>表現</td><td>0.0</td><td>10.0</td><td>60.0</td><td>23.3</td></tr>
+            <tr><td>努力程度</td><td>20.0</td><td>60.0</td><td>30.0</td><td>36.7</td></tr>
+            <tr><td>挫折感</td><td>0.0</td><td>10.0</td><td>50.0</td><td>20.0</td></tr>
+            <tr class="sig-sum"><td>整體</td><td>16.7</td><td>18.3</td><td>50.0</td><td>28.3</td></tr>
+          </table>
+          <table class="sig-t"><caption>SUS 各受試者分數（越高越好）</caption>
+            <tr><th></th><th>P1</th><th>P2</th><th>P3</th><th>平均</th></tr>
+            <tr class="sig-sum"><td>SUS 分數</td><td>87.5</td><td>80.0</td><td>65.0</td><td>77.5</td></tr>
+            <tr><td>等級</td><td>Excellent</td><td>Good</td><td>Poor</td><td>Good</td></tr>
+          </table>
+        </div>
+        <p class="proto-cap">樣本數只有 3 人，數字僅供方向參考，不具統計上的結論性。</p>
+
+        <h2>主要發現</h2>
+        <ul>
+          <li><strong>草圖加語音很自然。</strong>三位受試者都覺得圈出範圍再開口說明非常直覺。打字會讓人過度斟酌措辭，語音則能直接說出想法。</li>
+          <li><strong>預覽就像草稿。</strong>成本低、也能快速檢查，特別適合移動特定物件這類局部編輯。三個預覽剛剛好，再多就會讓選擇太多。</li>
+          <li><strong>比編輯文字提示詞更有掌控感。</strong>看過 GenTune 示範後，受試者覺得直接修改一長串提示詞很脆弱，改一個字可能影響畫面的其他部分。他們也指出，在已經很清楚要改什麼、需要極度精準時，GenTune 更有優勢，並建議未來結合兩種做法。</li>
+          <li><strong>介面建議：</strong>送出前顯示語音轉出的文字、預覽支援懸停放大，以及把「Regenerate」改成更清楚的「Generate again」。</li>
+        </ul>
+
+        <h2>限制與未來工作</h2>
+        <p>樣本很小（n = 3），而且全都是我認識的人，結果可能比在更廣的族群中更正面。系統是人工模擬的，所以關於節省運算的說法只是設計意圖，並非實測效能；GenTune 的比較也只來自觀看示範。接下來的方向是：串接真正的 LLM 做完整實作、以更多受試者與客觀的準確度指標進行對照實驗，以及如受試者所建議的，把草圖與語音錨定結合提示詞標籤編輯，做成混合式系統。</p>
       `,
     },
     role: { en: 'Problem Framing, Prototype, User Study, Paper Writing', zh: '問題發想、原型、使用者研究、論文撰寫' },
-    tags: ['HCI', 'Wizard-of-Oz', 'User Study', 'ACM Paper'],
+    tags: ['HCI', 'Wizard-of-Oz', 'User Study', 'ACM-format Paper'],
     link: '',
     images: [],
   },
@@ -778,34 +963,105 @@ const projects = {
   'exhibit-01': {
     category: { en: 'Exhibition', zh: '展覽創作' },
     title: { en: 'life in mind — a Four-Screen Video Installation', zh: 'life in mind — 四面螢幕影像裝置' },
+    time: { en: 'December 2024', zh: '2024 年 12 月' },
     desc: {
-      en: 'A box with a screen on each of its four sides, each playing a video that shows one side of my mind.',
-      zh: '一個箱子，四面各有一個螢幕，播放四支影片，呈現我大腦的四個面向。',
+      en: 'A wooden box with a screen on each of its four sides, playing four videos of everyday life, like the many facets of a human brain.',
+      zh: '一個木箱，四面各有一個螢幕，播放四支生活情境的影片，像人類大腦呈現生活的多重面相。',
     },
     overview: {
       en: `
         <h2>Role</h2>
-        <p>Co-creator (made with a friend); also President of ITlab, leading the exhibition</p>
+        <p>Co-creator with 郭謹瑚 (ITlab Vice President), as the group <em>PARENTS</em>. We co-created the shooting and the script for each video; the <strong>editing and color grading of all four videos were my own work</strong>. The work was shown at ITlab&rsquo;s 15th annual exhibition, which I led as ITlab President.</p>
 
         <h2>Concept</h2>
-        <p>A box with a screen on each side plays four videos. Each video stands for one part of me, together showing four facets of my mind.</p>
+        <p>Everyone has many ways of pursuing life. We packed collected scenes of daily life into a wooden box, so that the space works like a human brain, showing the many sides of a person and a rich inner world.</p>
+        <p>Four screens, four fragments:</p>
+        <ul>
+          <li><strong>Running at Full Speed</strong> (高速運轉): it is okay to stop.</li>
+          <li><strong>Food Special</strong> (美食特輯): a source of happiness.</li>
+          <li><strong>Memory of the Sea</strong> (海的記憶): a healing, fleeting moment.</li>
+          <li><strong>Hedgehog Life</strong> (刺蝟人生): the me of right now is good too.</li>
+        </ul>
+        <p>Through them we wanted to say: even under the pressure of society, people still hold a warm longing for life and keep searching for the freedom and desire deep inside.</p>
+
+        <h2>Installation</h2>
+        <p>A wooden box serves as the space, with a screen on each of its four sides. It sits on a square table covered with a tablecloth, so the fragmented clips feel like looking into a small, private room.</p>
+        <div class="lim-photo"><img src="lim-exhibit-photo.jpg" alt="The installation on display"></div>
+        <p class="proto-cap">The work on display at the exhibition.</p>
+        <div class="lim-photo"><iframe src="https://www.youtube-nocookie.com/embed/nfn-iqoPgL4" title="Life In Mind - exhibition" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+        <p class="proto-cap">Exhibition footage.</p>
+
+        <h2>The Four Videos</h2>
+        <div class="lim-grid">
+          <figure><iframe src="https://www.youtube-nocookie.com/embed/xhUAXwI7xTs" title="Life In Mind - speed" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>Running at Full Speed</figcaption></figure>
+          <figure><iframe src="https://www.youtube-nocookie.com/embed/zXvS7HYF_tw" title="Life In Mind - food" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>Food Special</figcaption></figure>
+          <figure><iframe src="https://www.youtube-nocookie.com/embed/aNXgXGAHhvU" title="Life In Mind - sea" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>Memory of the Sea</figcaption></figure>
+          <figure><iframe src="https://www.youtube-nocookie.com/embed/kTwCEDHstX0" title="Life In Mind - hedgehog" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>Hedgehog Life</figcaption></figure>
+        </div>
+
+        <h2>Audience Interaction</h2>
+        <p>We added an audience platform on Padlet, with a signboard next to the box that guides visitors to the page, so viewers can leave their own responses after watching.</p>
+
+        <h2>Process</h2>
+        <ul>
+          <li>Shot the four videos and wrote their scripts together; I edited and color-graded all of them</li>
+          <li>Designed the title cards</li>
+          <li>Built the wooden box</li>
+          <li>Set up the Padlet page and its guide sign</li>
+          <li>Tested the playback equipment</li>
+        </ul>
 
         <h2>Exhibition</h2>
-        <p>Shown at ITlab's 15th annual exhibition 《把自己塞進地球的方法》 (December 2024), which I led as ITlab President.</p>
+        <p>Shown at ITlab&rsquo;s 15th annual exhibition 《把自己塞進地球的方法》 (December 2024).</p>
       `,
       zh: `
-        <h2>Role</h2>
-        <p>共同創作（與一位朋友合作）；同時為 ITlab 主席，帶領本屆年展</p>
+        <h2>我的角色</h2>
+        <p>與郭謹瑚（ITlab 副主席）共同創作（組別名稱 PARENTS）。每支影片的拍攝與內容腳本由我們共同創作，<strong>四支影片的剪輯與調色則是我個人完成</strong>。作品於 ITlab 第 15 屆年展展出，該屆年展由我擔任 ITlab 主席帶領。</p>
 
         <h2>概念</h2>
-        <p>一個箱子，四面各有一個螢幕，播放四支影片。每支影片代表我的一個部分，合起來呈現我大腦的四個面向。</p>
+        <p>每個人都有多種追求生活的方式。我們把搜集到的各種生活情境塞進一個木箱，讓這個空間像人類的大腦，呈現人在生活中的多重面相與豐富的內在世界。</p>
+        <p>四個螢幕，四段碎片：</p>
+        <ul>
+          <li><strong>《高速運轉》</strong>：停下來也很好。</li>
+          <li><strong>《美食特輯》</strong>：快樂的來源。</li>
+          <li><strong>《海的記憶》</strong>：療癒的瞬息。</li>
+          <li><strong>《刺蝟人生》</strong>：現在的我也很好。</li>
+        </ul>
+        <p>我們想透過這些內容傳達：即使在社會的壓抑下，人們依然心懷對生活的熱切嚮往，不斷追尋內心深處的自由與渴望。</p>
+
+        <h2>呈現方式</h2>
+        <p>以一個木箱作為空間，四面都有螢幕。木箱放在鋪著桌巾的四方桌上，讓這些碎片化的影像，像是窺看一個小小的私人房間。</p>
+        <div class="lim-photo"><img src="lim-exhibit-photo.jpg" alt="作品展出記錄"></div>
+        <p class="proto-cap">作品在展場的展出情況。</p>
+        <div class="lim-photo"><iframe src="https://www.youtube-nocookie.com/embed/nfn-iqoPgL4" title="Life In Mind - exhibition" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+        <p class="proto-cap">展場紀錄。</p>
+
+        <h2>四支影片</h2>
+        <div class="lim-grid">
+          <figure><iframe src="https://www.youtube-nocookie.com/embed/xhUAXwI7xTs" title="Life In Mind - speed" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>《高速運轉》</figcaption></figure>
+          <figure><iframe src="https://www.youtube-nocookie.com/embed/zXvS7HYF_tw" title="Life In Mind - food" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>《美食特輯》</figcaption></figure>
+          <figure><iframe src="https://www.youtube-nocookie.com/embed/aNXgXGAHhvU" title="Life In Mind - sea" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>《海的記憶》</figcaption></figure>
+          <figure><iframe src="https://www.youtube-nocookie.com/embed/kTwCEDHstX0" title="Life In Mind - hedgehog" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>《刺蝟人生》</figcaption></figure>
+        </div>
+
+        <h2>觀眾互動</h2>
+        <p>我們另外架設了 Padlet 觀眾互動平台，並在木箱旁放上介面指引牌，引導觀眾在看完之後留下自己的回應。</p>
+
+        <h2>製作過程</h2>
+        <ul>
+          <li>共同拍攝四支影片、撰寫內容腳本；四支影片的剪輯與調色由我個人完成</li>
+          <li>設計字卡</li>
+          <li>製作木箱</li>
+          <li>架設 Padlet 頁面與指引牌</li>
+          <li>確認播放設備運作正常</li>
+        </ul>
 
         <h2>展覽</h2>
-        <p>於 ITlab 第 15 屆年展《把自己塞進地球的方法》（2024 年 12 月）展出，該屆年展由我擔任主席帶領。</p>
+        <p>於 ITlab 第 15 屆年展《把自己塞進地球的方法》（2024 年 12 月）展出。</p>
       `,
     },
-    role: { en: 'Co-creator, Exhibition Lead', zh: '共同創作、年展主席' },
-    tags: ['Installation', 'Video', 'Exhibition'],
+    role: { en: 'Co-creator (shooting, scripts), Video Editing and Color Grading, Exhibition Lead', zh: '共同創作（拍攝、腳本）、影片剪輯與調色、年展主席' },
+    tags: ['Installation', 'Video', 'Exhibition', 'Padlet'],
     link: '',
     images: [],
   },
