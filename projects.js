@@ -131,7 +131,7 @@ const projects = {
     overview: {
       en: `
         <h2>Role</h2>
-        <p>FinTech Department, UI Project Intern · July – August 2025 · Figma, Weba</p>
+        <p>FinTech Department, UI Project Intern · Tools: Figma, Weba</p>
 
         <h2>Background</h2>
         <p>During my internship at Hua Nan Bank's FinTech department, customers kept asking support how to do basic tasks in the mobile banking app. There was no self-serve guide that walked them through these flows step by step. My project was a set of tutorial pages on the bank's website for three of those tasks.</p>
@@ -154,7 +154,7 @@ const projects = {
         <h3 class="dsn-h3">Logged-in and logged-out paths are separate</h3>
         <p>The first tap differs depending on whether the customer has logged in, so each path has its own steps and its own screenshots, instead of one flow with "if you are logged in…" branches.</p>
         <h3 class="dsn-h3">Numbered steps with highlighted screenshots</h3>
-        <p>Every step is a phone screenshot with the tap target circled and a one-line instruction under it. Longer flows continue in a carousel so the page stays short.</p>
+        <p>Every step is a phone screenshot with the tap target circled and a one-line instruction under it.</p>
         <h3 class="dsn-h3">Rules shown where they matter</h3>
         <p>At the bottom of the queue-number and form pages, a notice box states the conditions that affect the customer, such as showing the queue record at the counter, how long a pre-filled form is kept, and the limit on forms per visit.</p>
 
@@ -165,24 +165,20 @@ const projects = {
         <h2>Prototype — Online Queue Number</h2>
         <div class="proto-scroll"><img src="hn-queue.jpg" alt="Queue number page, full"></div>
         <p class="proto-cap">Full page prototype (scroll inside the frame). The three channels, app, LINE and website, each have their own steps.</p>
-        <div class="proto-scroll"><img src="hn-queue-2.jpg" alt="Queue number page, carousel page 2"></div>
-        <p class="proto-cap">The same page with the carousels moved to the next slide.</p>
-
+        
         <h2>Prototype — Online Pre-filled Form</h2>
         <div class="proto-scroll"><img src="hn-reserve.jpg" alt="Pre-filled form page, full"></div>
         <p class="proto-cap">Full page prototype (scroll inside the frame).</p>
-        <div class="proto-scroll"><img src="hn-reserve-2.jpg" alt="Pre-filled form page, carousel page 2"></div>
-        <p class="proto-cap">Carousel moved to the next slide, showing the form-filling steps.</p>
-
+        
         <h2>Outcome</h2>
-        <p>Delivered three self-serve tutorial pages that are live on the Hua Nan Bank website, so customers can follow the steps on their own without contacting support.</p>
+        <p>Delivered three self-serve tutorial pages that are live on the Hua Nan Bank website, so customers can find the answer on the website itself, reducing the extra cost of customer-service enquiries.</p>
 
         <h2>Live Page</h2>
         <p><a href="https://camp.hncb.com.tw/weba073-0005/%E9%A0%81%E9%9D%A2?deviceModeForBot=desktop&slideIndex=0" target="_blank" rel="noopener">Open the published tutorial page on the Hua Nan Bank website</a></p>
       `,
       zh: `
         <h2>角色</h2>
-        <p>金融科技部 UI 專案實習人員 · 2025 年 7–8 月 · Figma、Weba</p>
+        <p>金融科技部 UI 專案實習人員 · 使用工具：Figma、Weba</p>
 
         <h2>專案背景</h2>
         <p>在華南銀行金融科技部實習期間，客戶常常為了行動銀行裡的基本操作詢問客服，但沒有一份自助式的教學，可以一步一步帶著他們操作。我的專案是在銀行官網上，針對其中三項服務製作操作教學頁面。</p>
@@ -205,7 +201,7 @@ const projects = {
         <h3 class="dsn-h3">已登入與未登入分成兩條路徑</h3>
         <p>登入與否，第一個要點的位置就不一樣，所以兩條路徑各自有步驟和截圖，不用在同一個流程裡寫「如果你已登入…」。</p>
         <h3 class="dsn-h3">編號步驟加上標註的截圖</h3>
-        <p>每一步都是手機截圖，把要點的位置圈起來，下面再配一行說明。比較長的流程用輪播接續，頁面不會太長。</p>
+        <p>每一步都是手機截圖，把要點的位置圈起來，下面再配一行說明。</p>
         <h3 class="dsn-h3">規則放在需要的地方</h3>
         <p>線上取號和預約填單頁面的最下方有注意事項框，說明會影響客戶的條件，例如臨櫃時要出示取號紀錄、預填資料的保留天數，以及每次可預填的筆數上限。</p>
 
@@ -216,17 +212,13 @@ const projects = {
         <h2>Prototype — 線上取號</h2>
         <div class="proto-scroll"><img src="hn-queue.jpg" alt="線上取號頁面全頁"></div>
         <p class="proto-cap">完整頁面 prototype（可在框內捲動）。APP、LINE、官網三個管道各有自己的步驟。</p>
-        <div class="proto-scroll"><img src="hn-queue-2.jpg" alt="線上取號頁面 輪播第二頁"></div>
-        <p class="proto-cap">同一頁面，輪播切換到下一張。</p>
-
+        
         <h2>Prototype — 線上預約填單</h2>
         <div class="proto-scroll"><img src="hn-reserve.jpg" alt="線上預約填單頁面全頁"></div>
         <p class="proto-cap">完整頁面 prototype（可在框內捲動）。</p>
-        <div class="proto-scroll"><img src="hn-reserve-2.jpg" alt="線上預約填單頁面 輪播第二頁"></div>
-        <p class="proto-cap">輪播切換到下一張，顯示填寫預約資料的步驟。</p>
-
+        
         <h2>成果</h2>
-        <p>完成三個自助式操作教學頁面，已上線在華南銀行官網，客戶可以自己依照步驟操作，不需要另外聯繫客服。</p>
+        <p>完成三個自助式操作教學頁面，已上線在華南銀行官網，客戶在官網上就能找到答案，減少詢問客服的額外成本。</p>
 
         <h2>實際上線頁面</h2>
         <p><a href="https://camp.hncb.com.tw/weba073-0005/%E9%A0%81%E9%9D%A2?deviceModeForBot=desktop&slideIndex=0" target="_blank" rel="noopener">開啟華南銀行官網上的教學頁面</a></p>
@@ -888,8 +880,8 @@ const projects = {
     category: { en: 'UI/UX Concept', zh: 'UI/UX 概念' },
     title: { en: 'Dream Pulse — a Sleep-Aware Smart Lamp', zh: 'Dream Pulse — 睡眠感應智慧燈' },
     desc: {
-      en: 'An Arduino smart-home prototype that reads bed presence and heart rate to dim, switch off and restore the bedroom light by itself.',
-      zh: '用 Arduino 做的智慧居家原型，透過上下床與心率偵測，自動調暗、關閉與恢復臥室燈光。',
+      en: 'A smart-home prototype built with Arduino. It detects getting in and out of bed through pressure sensing, along with heart rate, to adjust the bedroom lighting automatically.',
+      zh: '使用 Arduino 製作智慧居家原型，此原型可以透過上下床的壓力偵測與心率偵測，自動調整臥室燈光。',
     },
     overview: {
       en: `
