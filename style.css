@@ -328,3 +328,4 @@ ul { list-style: none; }
 
 .nav-links a { transition: color .2s; }
 .nav-links a.active { color: var(--blue); font-weight: 500; }
+.nav-logo { color: var(--ink); }
