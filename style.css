@@ -343,3 +343,13 @@ ul { list-style: none; }
 .skill-card, .skill-card.reveal { opacity: 1; transform: none; transition: none; }
 .skill-card:hover { transform: none; box-shadow: none; }
 .skill-card:hover .skill-ico { transform: none; }
+
+/* skills: tighter spacing on desktop so the whole section fits one screen (type sizes unchanged) */
+@media (min-width: 901px) {
+  #skills { padding-top: 5.2rem; padding-bottom: 1.5rem; }
+  #skills .section-title { margin-bottom: 1.6rem; }
+  #skills .skills-grid { gap: 1rem; }
+  #skills .skill-card { padding: .8rem 1rem 1.2rem; }
+  #skills .skill-art { height: 64px; margin-bottom: .4rem; }
+  #skills .skill-tools { padding-top: .7rem; }
+}
