@@ -1,7 +1,7 @@
 // ── PROJECT DATA ──
 const projects = {
   'graduation': {
-    category: { en: 'Graduation Project · NCCU Digital Content & Technology Program, 17th Graduation Exhibition 《s:ync》', zh: '畢業專題 · 政大數位內容與科技學士學位學程第十七屆畢業展《s:ync》' },
+    category: { en: 'Graduation Project · NCCU Digital Content & Technology Program, 17th Graduation Exhibition “s:ync”', zh: '畢業專題 · 政大數位內容與科技學士學位學程第十七屆畢業展《s:ync》' },
     title: { en: 'Pathways in Bloom', zh: '阡陌．盛放' },
     time: { en: 'May 23–24, 2026 · C-LAB, Taiwan Contemporary Culture Lab', zh: '2026 年 5 月 23–24 日 · 臺灣當代文化實驗場 C-LAB' },
     desc: { en: 'Re-imagining traditional Taiwanese window grilles through light, projection and interaction — an exhibition that lets visitors step into the alleys and watch the city\'s memory bloom.', zh: '以光影、投影與互動重新詮釋台灣傳統鐵窗花，帶觀眾走進阡陌，看見城市的記憶靜靜盛放。' },
@@ -999,7 +999,7 @@ const projects = {
         </ul>
 
         <h2>Exhibition</h2>
-        <p>Shown at ITlab&rsquo;s 15th annual exhibition 《把自己塞進地球的方法》 (December 2024).</p>
+        <p>Shown at ITlab&rsquo;s 15th annual exhibition “How to Squeeze Myself into the Earth” (把自己塞進地球的方法) (December 2024).</p>
       `,
       zh: `
         <h2>我的角色</h2>
