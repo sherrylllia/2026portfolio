@@ -32,3 +32,15 @@ function render() {
 window.onLangChange = render;
 initLang();
 window.scrollTo(0, 0);
+
+// ── Back button: return to where the visitor was on the home page ──
+(function () {
+  const b = document.getElementById('backBtn');
+  if (!b) return;
+  b.addEventListener('click', e => {
+    let fromHome = false;
+    try { fromHome = !!document.referrer && new URL(document.referrer).origin === location.origin && /(^|\/)(index\.html)?$/.test(new URL(document.referrer).pathname); } catch (err) {}
+    try { sessionStorage.setItem('fromBack', '1'); } catch (err) {}
+    if (fromHome && history.length > 1) { e.preventDefault(); history.back(); }
+  });
+})();

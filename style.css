@@ -325,3 +325,6 @@ ul { list-style: none; }
 .work-card .work-tags { padding-right: 3.4rem; }
 
 .keep-case { text-transform: none; }
+
+.nav-links a { transition: color .2s; }
+.nav-links a.active { color: var(--blue); font-weight: 500; }

@@ -66,3 +66,43 @@ if (hero && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     hero.style.setProperty('--py', (y * 18).toFixed(1) + 'px');
   });
 }
+
+// ── nav: highlight the section currently in view ──
+(function () {
+  const links = [...document.querySelectorAll('.nav-links a[href^="#"]')];
+  if (!links.length) return;
+  const secs = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  function spy() {
+    const y = window.innerHeight * 0.35;
+    let cur = null;
+    secs.forEach(s => { if (s.getBoundingClientRect().top <= y) cur = s.id; });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = secs[secs.length - 1].id;
+    links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + cur));
+  }
+  window.addEventListener('scroll', spy, { passive: true });
+  window.addEventListener('resize', spy);
+  spy();
+})();
+
+// ── remember scroll position when opening a project, restore on return ──
+(function () {
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
+  document.addEventListener('click', e => {
+    const a = e.target.closest && e.target.closest('a[href^="project.html"]');
+    if (a) { try { sessionStorage.setItem('homeScroll', String(window.scrollY)); } catch (e2) {} }
+  });
+  let back = false;
+  try {
+    const nav = performance.getEntriesByType('navigation')[0];
+    back = (nav && nav.type === 'back_forward') || sessionStorage.getItem('fromBack') === '1';
+    sessionStorage.removeItem('fromBack');
+  } catch (e) {}
+  const y = parseInt((function () { try { return sessionStorage.getItem('homeScroll'); } catch (e) { return null; } })(), 10);
+  if (back && y > 0 && !isNaN(y)) {
+    const go = () => window.scrollTo(0, y);
+    go();
+    requestAnimationFrame(go);
+    setTimeout(go, 150);
+    window.addEventListener('load', go);
+  }
+})();
