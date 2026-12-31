@@ -329,3 +329,5 @@ ul { list-style: none; }
 .nav-links a { transition: color .2s; }
 .nav-links a.active { color: var(--blue); font-weight: 500; }
 .nav-logo { color: var(--ink); }
+.nav-logo { transition: color .2s; }
+.nav-logo.active { color: var(--blue); }

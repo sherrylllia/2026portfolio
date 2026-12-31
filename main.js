@@ -78,6 +78,7 @@ if (hero && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     secs.forEach(s => { if (s.getBoundingClientRect().top <= y) cur = s.id; });
     if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = secs[secs.length - 1].id;
     links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + cur));
+    const logo = document.querySelector('.nav-logo'); if (logo) logo.classList.toggle('active', !cur);
   }
   window.addEventListener('scroll', spy, { passive: true });
   window.addEventListener('resize', spy);
