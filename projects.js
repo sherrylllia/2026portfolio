@@ -181,13 +181,13 @@ const projects = {
 
         <h2>三個教學頁面</h2>
         <div class="dp-cards">
-          <div class="dp-card"><div class="dp-title">查詢分行等待人數</div><ul><li>行動銀行 APP</li><li>已登入、未登入兩條路徑</li></ul></div>
-          <div class="dp-card"><div class="dp-title">線上取號</div><ul><li>行動銀行 APP</li><li>LINE 官方帳號</li><li>官方網站</li></ul></div>
-          <div class="dp-card"><div class="dp-title">線上預約填單</div><ul><li>行動銀行 APP</li><li>已登入、未登入兩條路徑</li></ul></div>
+          <div class="dp-card"><div class="dp-title">查詢分行等待人數</div><ul><li>行動銀行 App</li><li>已登入、未登入兩條路徑</li></ul></div>
+          <div class="dp-card"><div class="dp-title">線上取號</div><ul><li>行動銀行 App</li><li>LINE 官方帳號</li><li>官方網站</li></ul></div>
+          <div class="dp-card"><div class="dp-title">線上預約填單</div><ul><li>行動銀行 App</li><li>已登入、未登入兩條路徑</li></ul></div>
         </div>
 
         <h2>我的角色</h2>
-        <p>梳理行動銀行 APP、LINE 與官網上既有的操作流程，找出客戶需要引導的步驟。</p>
+        <p>梳理行動銀行 App、LINE 與官網上既有的操作流程，找出客戶需要引導的步驟。</p>
         <p>在 Figma 規劃頁面結構與步驟式 UI：主視覺、三步驟摘要、附標註截圖的詳細步驟、前往按鈕與注意事項。</p>
         <p>使用 Weba 建置頁面，並發布在銀行官網上。</p>
 
@@ -203,11 +203,11 @@ const projects = {
 
         <h2>Prototype — 查詢分行等待人數</h2>
         <div class="proto-scroll"><img src="hn-wait.jpg" alt="查詢分行等待人數頁面全頁"></div>
-        <p class="proto-cap">完整頁面 prototype（可在框內捲動）：主視覺、三步驟摘要、已登入與未登入的步驟，最後是前往 APP 的按鈕。</p>
+        <p class="proto-cap">完整頁面 prototype（可在框內捲動）：主視覺、三步驟摘要、已登入與未登入的步驟，最後是前往 App 的按鈕。</p>
 
         <h2>Prototype — 線上取號</h2>
         <div class="proto-scroll"><img src="hn-queue.jpg" alt="線上取號頁面全頁"></div>
-        <p class="proto-cap">完整頁面 prototype（可在框內捲動）。APP、LINE、官網三個管道各有自己的步驟。</p>
+        <p class="proto-cap">完整頁面 prototype（可在框內捲動）。App、LINE、官網三個管道各有自己的步驟。</p>
         
         <h2>Prototype — 線上預約填單</h2>
         <div class="proto-scroll"><img src="hn-reserve.jpg" alt="線上預約填單頁面全頁"></div>
@@ -361,9 +361,9 @@ const projects = {
   },
   'uiux-03': {
     category: { en: 'UI/UX Concept', zh: 'UI/UX 概念' },
-    title: { en: 'HomeMate — a rental & roommate-matching app design', zh: '「居然有你」租屋與找室友 App 服務設計' },
+    title: { en: 'HomeMate — a rental & roommate-matching App design', zh: '「居然有你」租屋與找室友 App 服務設計' },
     desc: {
-      en: 'A rental & roommate-matching app helping young renters find both their ideal home and the right roommate in one place.',
+      en: 'A rental & roommate-matching App helping young renters find both their ideal home and the right roommate in one place.',
       zh: '一款租屋與找室友的服務型 App，幫助年輕租屋族一站解決找房與找室友的需求。',
     },
     overview: {
@@ -418,14 +418,14 @@ const projects = {
         <p class="proto-cap">From a roommate&rsquo;s profile, start a chat in a pop-up window or expand it to the full chat page.</p>
         <h3 class="dsn-h3">Flow 4 — End the chat &amp; review</h3>
         <img src="hm-flow-4.jpg" alt="Flow 4: end chat and review">
-        <p class="proto-cap">After a chat, the app checks whether the two became roommates and, if so, invites an honest rating; a 24-hour reminder keeps conversations from going silent.</p>
+        <p class="proto-cap">After a chat, the App checks whether the two became roommates and, if so, invites an honest rating; a 24-hour reminder keeps conversations from going silent.</p>
 
         <h2>Prototype</h2>
-        <div class="phone-shot"><img src="3-1.png" alt="HomeMate app launch screen"></div>
+        <div class="phone-shot"><img src="3-1.png" alt="HomeMate App launch screen"></div>
         <p class="proto-cap">App launch screen. The full interactive prototype is linked below.</p>
 
         <h2>Philosophy</h2>
-        <p>Honesty and plain speaking are the core of the app. It tries to close the information gap between users so everyone can find a good roommate and a good home.</p>
+        <p>Honesty and plain speaking are the core of the App. It tries to close the information gap between users so everyone can find a good roommate and a good home.</p>
 
         <h2>Tools</h2>
         <p>Figma</p>
@@ -470,8 +470,8 @@ const projects = {
         <div class="dsn-swatches"><div class="dsn-sw"><span class="dsn-dot" style="background:#00916E"></span><span>綠<br><code>#00916E</code></span></div><div class="dsn-sw"><span class="dsn-dot" style="background:#FBC400"></span><span>黃<br><code>#FBC400</code></span></div></div>
 
         <h2>使用者流程</h2>
-        <h3 class="dsn-h3">Flow 1：登入 APP</h3>
-        <img src="hm-flow-1.jpg" alt="Flow 1：登入 APP">
+        <h3 class="dsn-h3">Flow 1：登入 App</h3>
+        <img src="hm-flow-1.jpg" alt="Flow 1：登入 App">
         <p class="proto-cap">登入或註冊、填寫個人資料，進入 App 首頁後選擇找房或找室友。</p>
         <h3 class="dsn-h3">Flow 2：室友篩選方式</h3>
         <img src="hm-flow-2.jpg" alt="Flow 2：室友篩選方式">
@@ -591,10 +591,10 @@ const projects = {
 
   'uiux-05': {
     category: { en: 'UI/UX Concept', zh: 'UI/UX 概念' },
-    title: { en: 'Culture Coin App — Redesign', zh: '文化幣 APP Redesign' },
+    title: { en: 'Culture Coin App — Redesign', zh: '文化幣 App Redesign' },
     desc: {
-      en: 'A redesign of the Culture Coin app, rebuilding the payment flow and the information architecture of the merchant map.',
-      zh: '重新設計文化幣 APP，改善付款流程與可使用文化幣商家地圖的資訊架構。',
+      en: 'A redesign of the Culture Coin App, rebuilding the payment flow and the information architecture of the merchant map.',
+      zh: '重新設計文化幣 App，改善付款流程與可使用文化幣商家地圖的資訊架構。',
     },
     overview: {
       en: `
@@ -642,14 +642,14 @@ const projects = {
         <p>問卷設計、付款流程與商家地圖 filter 重新設計、簡報與 present（小組作業，第 2 組）</p>
 
         <h2>專案背景</h2>
-        <p>文化幣是政府發給 16 到 22 歲青少年的藝文消費點數：每人 1,200 點（1 點 = 新台幣 1 元），使用期限一年。配套的文化幣 APP 可以領取點數、向合作商家付款、查詢可使用的商家，並瀏覽藝文活動。</p>
-        <p>我自己常用文化幣買票，覺得付款流程不好用。進行問卷與訪談後發現，問題不只是付款：APP 的資訊架構也讓人很難找到能用文化幣的店家與值得去的活動。</p>
+        <p>文化幣是政府發給 16 到 22 歲青少年的藝文消費點數：每人 1,200 點（1 點 = 新台幣 1 元），使用期限一年。配套的文化幣 App 可以領取點數、向合作商家付款、查詢可使用的商家，並瀏覽藝文活動。</p>
+        <p>我自己常用文化幣買票，覺得付款流程不好用。進行問卷與訪談後發現，問題不只是付款：App 的資訊架構也讓人很難找到能用文化幣的店家與值得去的活動。</p>
 
         <h2>痛點與需求</h2>
         <ul>
           <li><strong>臨櫃結帳卡很久很尷尬。</strong>付款條碼放在最後一個頁籤「我的帳戶」，不熟悉的使用者結帳時會手忙腳亂；前期研究也發現臨櫃結帳比例遠高於線上。<em>需求：付款條碼放首頁、簡化付款流程。</em></li>
           <li><strong>不知道文化幣可以用在哪。</strong>地圖不方便查找、icon 不易識別，也沒有顯示商店名稱。<em>需求：加強搜尋、調整 icon、標註店名。</em></li>
-          <li><strong>查找藝文活動資訊苦無門。</strong>活動資訊散落各地，APP 雖有統整，但查找不便、推播內容也沒有邏輯。<em>需求：依所在地點推播活動，並加強搜尋。</em></li>
+          <li><strong>查找藝文活動資訊苦無門。</strong>活動資訊散落各地，App 雖有統整，但查找不便、推播內容也沒有邏輯。<em>需求：依所在地點推播活動，並加強搜尋。</em></li>
         </ul>
 
         <h2>我的工作</h2>
@@ -675,7 +675,7 @@ const projects = {
         <img src="cc-recap-3.jpg" alt="前後對照：整合活動頁籤並加入排序與篩選">
 
         <h2>心得</h2>
-        <p>多數人把 APP 視作付款工具，所以把付款放到最前面是最大的改動。這個專案讓我體會到，自己原本以為的問題，其實只是整體問題的一小部分。</p>
+        <p>多數人把 App 視作付款工具，所以把付款放到最前面是最大的改動。這個專案讓我體會到，自己原本以為的問題，其實只是整體問題的一小部分。</p>
       `,
     },
     role: { en: 'Survey Design, Information Architecture, Presenter', zh: '問卷設計、資訊架構、簡報與 present' },

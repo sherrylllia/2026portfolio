@@ -215,7 +215,7 @@ function applyTranslations(lang) {
     else if (dict[key]) el.textContent = dict[key];
   });
   const cur = document.getElementById('currentLang');
-  if (cur) cur.textContent = lang.toUpperCase();
+  if (cur) cur.textContent = lang === 'zh' ? '中文' : 'EN';
   document.querySelectorAll('.lang-option').forEach(btn => btn.classList.toggle('active', btn.dataset.lang === lang));
   try { localStorage.setItem('lang', lang); } catch (e) {}
   if (typeof window.onLangChange === 'function') window.onLangChange(lang);
